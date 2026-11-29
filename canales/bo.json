@@ -1,5 +1,16 @@
 [
   {
+    "name": "PAT",
+    "signals": [
+      {
+        "name": "Señal LPZ",
+        "url": "https://www.redpat.tv:8000/play/12/index.m3u8",
+        "idVideo": "",
+        "logo": ""
+      }
+    ]
+  },
+  {
     "name": "Gigavision",
     "signals": [
       {
@@ -39,17 +50,6 @@
     ]
   },
   {
-    "name": "Red Uno",
-    "signals": [
-      {
-        "name": "SCZ 4",
-        "url": "",
-        "idVideo": "xbzwtyy",
-        "logo": "https://s1.dmcdn.net/u/1KNmY1h2uZEnUYNEX/120x120"
-      }
-    ]
-  },
-  {
     "name": "ATB Bolivia",
     "signals": [
       {
@@ -67,19 +67,30 @@
     ]
   },
   {
+    "name": "Red Uno",
+    "signals": [
+      {
+        "name": "SCZ 4",
+        "url": "",
+        "idVideo": "xbzwtyy",
+        "logo": "https://s1.dmcdn.net/u/1KNmY1h36hyvSnt3d/120x120"
+      }
+    ]
+  },
+  {
     "name": "BoliviaTV",
     "signals": [
       {
         "name": "Sigue nuestra programación en 7.2",
         "url": "",
         "idVideo": "x9ny70y",
-        "logo": "https://s1.dmcdn.net/u/BVvRY1h32AKLOHbSp/120x120"
+        "logo": "https://s2.dmcdn.net/u/BVvRY1h38qNfyinY-/120x120"
       },
       {
         "name": "Sigue nuestra programación en 7.1",
         "url": "",
         "idVideo": "x9nzqpo",
-        "logo": "https://s2.dmcdn.net/u/BVvRY1h32AKLOHbSp/120x120"
+        "logo": "https://s2.dmcdn.net/u/BVvRY1h38qNfyinY-/120x120"
       }
     ]
   },
@@ -99,12 +110,6 @@
         "logo": ""
       },
       {
-        "name": "As Contenidos (720p)",
-        "url": "https://master.tucableip.com/ascontenido/index.m3u8",
-        "idVideo": "",
-        "logo": ""
-      },
-      {
         "name": "Asi es mi Pueblo TV (720p)",
         "url": "http://190.181.61.93:8000/play/a00g/index.m3u8",
         "idVideo": "",
@@ -119,12 +124,6 @@
       {
         "name": "ATB La Paz",
         "url": "https://stream.atb.com.bo/live/daniel/index.m3u8",
-        "idVideo": "",
-        "logo": ""
-      },
-      {
-        "name": "Audiokiss (1080p)",
-        "url": "https://master.tucableip.com/audiokisstv/index.m3u8",
         "idVideo": "",
         "logo": ""
       },
@@ -219,18 +218,6 @@
         "logo": ""
       },
       {
-        "name": "Dmoda Channel (1080p)",
-        "url": "https://master.tucableip.com/dmoda/index.m3u8",
-        "idVideo": "",
-        "logo": ""
-      },
-      {
-        "name": "EL DEBER (1080p)",
-        "url": "https://master.tucableip.com/eldebertv/index.m3u8",
-        "idVideo": "",
-        "logo": ""
-      },
-      {
         "name": "En Vivo TV (1080p)",
         "url": "http://190.181.61.93:8000/play/1520/index.m3u8",
         "idVideo": "",
@@ -251,12 +238,6 @@
       {
         "name": "FAP TV (480p)",
         "url": "https://nd106.republicaservers.com/hls/c7284/index.m3u8",
-        "idVideo": "",
-        "logo": ""
-      },
-      {
-        "name": "FTV (720p)",
-        "url": "https://master.tucableip.com/ftvhd/index.m3u8",
         "idVideo": "",
         "logo": ""
       },
@@ -363,12 +344,6 @@
         "logo": ""
       },
       {
-        "name": "Red TV Shop (720p)",
-        "url": "https://master.tucableip.com/redtvshop/index.m3u8",
-        "idVideo": "",
-        "logo": ""
-      },
-      {
         "name": "Red Uno (1080p)",
         "url": "http://190.181.61.93:8000/play/a002/index.m3u8",
         "idVideo": "",
@@ -465,12 +440,6 @@
         "logo": ""
       },
       {
-        "name": "TV Latina (1080p)",
-        "url": "https://master.tucableip.com/tvlatina/index.m3u8",
-        "idVideo": "",
-        "logo": ""
-      },
-      {
         "name": "TV OFF (1080p)",
         "url": "https://edge.enhdtv.com/tvoff/index.m3u8",
         "idVideo": "",
@@ -557,12 +526,6 @@
       {
         "name": "Unitel La Paz (576p)",
         "url": "http://190.181.61.93:8000/play/a00t/index.m3u8",
-        "idVideo": "",
-        "logo": ""
-      },
-      {
-        "name": "Unitel Santa Cruz (720p)",
-        "url": "https://mdstrm.com/live-stream-playlist/692b7e7ac84183fcf9e3462d.m3u8",
         "idVideo": "",
         "logo": ""
       },
