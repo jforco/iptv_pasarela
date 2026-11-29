@@ -1,5 +1,16 @@
 [
   {
+    "name": "PAT",
+    "signals": [
+      {
+        "name": "Señal LPZ",
+        "url": "https://www.redpat.tv:8000/play/12/index.m3u8",
+        "idVideo": "",
+        "logo": ""
+      }
+    ]
+  },
+  {
     "name": "Gigavision",
     "signals": [
       {
@@ -11,17 +22,6 @@
       {
         "name": "Señal LPZ",
         "url": "https://tv2.bitstreaming.net:3576/live/gigavisionlplive.m3u8",
-        "idVideo": "",
-        "logo": ""
-      }
-    ]
-  },
-  {
-    "name": "Cadena A",
-    "signals": [
-      {
-        "name": "Señal en vivo",
-        "url": "https://5fe2654d6127d.streamlock.net:443/cadenaa/videocadenaa/playlist.m3u8",
         "idVideo": "",
         "logo": ""
       }
@@ -45,13 +45,13 @@
         "name": "ATB BOLIVIA",
         "url": "",
         "idVideo": "x84eirw",
-        "logo": "https://s1.dmcdn.net/u/1E8-X1h2QUSIOCqJL/120x120"
+        "logo": "https://s2.dmcdn.net/u/1E8-X1h2QUSIOCqJL/120x120"
       },
       {
         "name": "Atb Cochabamba",
         "url": "",
         "idVideo": "x89sfvo",
-        "logo": "https://s2.dmcdn.net/u/1E8-X1h2QUSIOCqJL/120x120"
+        "logo": "https://s1.dmcdn.net/u/1E8-X1h2QUSIOCqJL/120x120"
       }
     ]
   },
@@ -62,7 +62,7 @@
         "name": "SCZ 4",
         "url": "",
         "idVideo": "xbzwtyy",
-        "logo": "https://s2.dmcdn.net/u/1KNmY1h2nqEk0KRK6/120x120"
+        "logo": "https://s2.dmcdn.net/u/1KNmY1h2uZEnUYNEX/120x120"
       }
     ]
   },
@@ -73,19 +73,25 @@
         "name": "Sigue nuestra programación en 7.2",
         "url": "",
         "idVideo": "x9ny70y",
-        "logo": "https://s1.dmcdn.net/u/BVvRY1h2rXoQ16Jhy/120x120"
+        "logo": "https://s1.dmcdn.net/u/BVvRY1h2v7rl_H6lm/120x120"
       },
       {
         "name": "Sigue nuestra programación en 7.1",
         "url": "",
         "idVideo": "x9nzqpo",
-        "logo": "https://s2.dmcdn.net/u/BVvRY1h2rXoQ16Jhy/120x120"
+        "logo": "https://s2.dmcdn.net/u/BVvRY1h2v7rl_H6lm/120x120"
       }
     ]
   },
   {
     "name": "Otros Canales",
     "signals": [
+      {
+        "name": "Abya Yala TV (720p)",
+        "url": "http://190.181.61.93:8000/play/a00m/index.m3u8",
+        "idVideo": "",
+        "logo": ""
+      },
       {
         "name": "Amitel TV (720p)",
         "url": "https://stv2.boliviaplay.com.bo/hls/stream.m3u8",
@@ -95,6 +101,12 @@
       {
         "name": "As Contenidos (720p)",
         "url": "https://master.tucableip.com/ascontenido/index.m3u8",
+        "idVideo": "",
+        "logo": ""
+      },
+      {
+        "name": "Asi es mi Pueblo TV (720p)",
+        "url": "http://190.181.61.93:8000/play/a00g/index.m3u8",
         "idVideo": "",
         "logo": ""
       },
@@ -123,8 +135,26 @@
         "logo": ""
       },
       {
+        "name": "Bolivia TV (1080p)",
+        "url": "http://190.181.61.93:8000/play/a001/index.m3u8",
+        "idVideo": "",
+        "logo": ""
+      },
+      {
+        "name": "Bolivia TV (576p)",
+        "url": "http://190.181.61.93:8000/play/a00u/index.m3u8",
+        "idVideo": "",
+        "logo": ""
+      },
+      {
         "name": "Bolivia TV (720p) [Not 24/7]",
         "url": "https://hls.tvabierta.net/hls/boliviatv.m3u8",
+        "idVideo": "",
+        "logo": ""
+      },
+      {
+        "name": "Bolivision (1080p)",
+        "url": "http://190.181.61.93:8000/play/a00j/index.m3u8",
         "idVideo": "",
         "logo": ""
       },
@@ -135,8 +165,8 @@
         "logo": ""
       },
       {
-        "name": "CEACOM TV (1080p) [Not 24/7]",
-        "url": "https://eu1.servers10.com:8081/ceacom/index.m3u8",
+        "name": "Canal Guia ABE (1080p)",
+        "url": "http://190.181.61.93:8000/play/a00q/index.m3u8",
         "idVideo": "",
         "logo": ""
       },
@@ -153,8 +183,20 @@
         "logo": ""
       },
       {
+        "name": "CTV (1080p)",
+        "url": "http://190.181.61.93:8000/play/a005/index.m3u8",
+        "idVideo": "",
+        "logo": ""
+      },
+      {
         "name": "CTV (720p)",
         "url": "https://streaming.ctvbolivia.com/app/ctv/ts:master.m3u8",
+        "idVideo": "",
+        "logo": ""
+      },
+      {
+        "name": "CVC (1080p)",
+        "url": "http://190.181.61.93:8000/play/a00p/index.m3u8",
         "idVideo": "",
         "logo": ""
       },
@@ -173,6 +215,12 @@
       {
         "name": "EL DEBER (1080p)",
         "url": "https://master.tucableip.com/eldebertv/index.m3u8",
+        "idVideo": "",
+        "logo": ""
+      },
+      {
+        "name": "En Vivo TV (1080p)",
+        "url": "http://190.181.61.93:8000/play/1520/index.m3u8",
         "idVideo": "",
         "logo": ""
       },
@@ -207,8 +255,14 @@
         "logo": ""
       },
       {
-        "name": "Imperial TV (720p)",
-        "url": "https://tv.centaurychile.com/imperial/streams/EnCyCiwNLsqEQ2kv2852222720686498.m3u8",
+        "name": "Gigavision La Paz (1080p)",
+        "url": "http://190.181.61.93:8000/play/a00i/index.m3u8",
+        "idVideo": "",
+        "logo": ""
+      },
+      {
+        "name": "GoGoPlayTV (720p)",
+        "url": "http://190.181.61.93:8000/play/a00d/index.m3u8",
         "idVideo": "",
         "logo": ""
       },
@@ -219,8 +273,20 @@
         "logo": ""
       },
       {
+        "name": "Palenque TV (576p)",
+        "url": "http://190.181.61.93:8000/play/a009/index.m3u8",
+        "idVideo": "",
+        "logo": ""
+      },
+      {
         "name": "Palenque TV",
         "url": "https://tv.bitstreaming.net:3234/live/palenquetvlive.m3u8",
+        "idVideo": "",
+        "logo": ""
+      },
+      {
+        "name": "PI MEDIA TV (1080p)",
+        "url": "https://183.giatvcdn.com/ssh101/ssh101/bolivianews/playlist.m3u8",
         "idVideo": "",
         "logo": ""
       },
@@ -257,12 +323,6 @@
       {
         "name": "Radio Mega TV Amazonia (720p)",
         "url": "https://ares.disfrutaenlared.com:1936/megatv/megatv/playlist.m3u8",
-        "idVideo": "",
-        "logo": ""
-      },
-      {
-        "name": "Radio TV Mega (720p)",
-        "url": "https://183.giatvcdn.com/ssh101/ssh101/radiotvmega26/playlist.m3u8",
         "idVideo": "",
         "logo": ""
       },
@@ -351,18 +411,6 @@
         "logo": ""
       },
       {
-        "name": "Sucremanta TV (1080p)",
-        "url": "https://183.giatvcdn.com/ssh101/ssh101/ok2026/playlist.m3u8",
-        "idVideo": "",
-        "logo": ""
-      },
-      {
-        "name": "TDT Multimedia (720p)",
-        "url": "https://video01.brascast.com/juan6318/juan6318/playlist.m3u8",
-        "idVideo": "",
-        "logo": ""
-      },
-      {
         "name": "TELE 6 (1080p)",
         "url": "https://183.giatvcdn.com/ssh101/ssh101/tele6/playlist.m3u8",
         "idVideo": "",
@@ -401,6 +449,12 @@
       {
         "name": "TV OFF (1080p)",
         "url": "https://edge.enhdtv.com/tvoff/index.m3u8",
+        "idVideo": "",
+        "logo": ""
+      },
+      {
+        "name": "TV Show Oruro (720p)",
+        "url": "http://tv.istbolivia.com:1935/tvshow/tvshow/playlist.m3u8",
         "idVideo": "",
         "logo": ""
       },
@@ -491,12 +545,6 @@
       {
         "name": "Unitel La Paz (576p)",
         "url": "http://190.181.61.93:8000/play/a00t/index.m3u8",
-        "idVideo": "",
-        "logo": ""
-      },
-      {
-        "name": "Unitel Santa Cruz (720p)",
-        "url": "https://mdstrm.com/live-stream-playlist/692b7e7ac84183fcf9e3462d.m3u8",
         "idVideo": "",
         "logo": ""
       },
