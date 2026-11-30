@@ -50,13 +50,30 @@
     ]
   },
   {
+    "name": "Red Uno",
+    "signals": [
+      {
+        "name": "La Paz 3",
+        "url": "",
+        "idVideo": "xbzxr3y",
+        "logo": "https://s2.dmcdn.net/u/1KNmY1h3EAK2gjixS/120x120"
+      },
+      {
+        "name": "SCZ 4",
+        "url": "",
+        "idVideo": "xbzwtyy",
+        "logo": "https://s2.dmcdn.net/u/1KNmY1h3EAK2gjixS/120x120"
+      }
+    ]
+  },
+  {
     "name": "ATB Bolivia",
     "signals": [
       {
         "name": "ATB BOLIVIA",
         "url": "",
         "idVideo": "x84eirw",
-        "logo": "https://s2.dmcdn.net/u/1E8-X1h2QUSIOCqJL/120x120"
+        "logo": "https://s1.dmcdn.net/u/1E8-X1h2QUSIOCqJL/120x120"
       },
       {
         "name": "Atb Cochabamba",
@@ -67,30 +84,19 @@
     ]
   },
   {
-    "name": "Red Uno",
-    "signals": [
-      {
-        "name": "SCZ 4",
-        "url": "",
-        "idVideo": "xbzwtyy",
-        "logo": "https://s1.dmcdn.net/u/1KNmY1h36hyvSnt3d/120x120"
-      }
-    ]
-  },
-  {
     "name": "BoliviaTV",
     "signals": [
       {
         "name": "Sigue nuestra programación en 7.2",
         "url": "",
         "idVideo": "x9ny70y",
-        "logo": "https://s2.dmcdn.net/u/BVvRY1h38qNfyinY-/120x120"
+        "logo": "https://s1.dmcdn.net/u/BVvRY1h3EVSGuXkeL/120x120"
       },
       {
         "name": "Sigue nuestra programación en 7.1",
         "url": "",
         "idVideo": "x9nzqpo",
-        "logo": "https://s2.dmcdn.net/u/BVvRY1h38qNfyinY-/120x120"
+        "logo": "https://s1.dmcdn.net/u/BVvRY1h3EVSGuXkeL/120x120"
       }
     ]
   },
@@ -110,6 +116,12 @@
         "logo": ""
       },
       {
+        "name": "As Contenidos (720p)",
+        "url": "https://master.tucableip.com/ascontenido/index.m3u8",
+        "idVideo": "",
+        "logo": ""
+      },
+      {
         "name": "Asi es mi Pueblo TV (720p)",
         "url": "http://190.181.61.93:8000/play/a00g/index.m3u8",
         "idVideo": "",
@@ -124,6 +136,12 @@
       {
         "name": "ATB La Paz",
         "url": "https://stream.atb.com.bo/live/daniel/index.m3u8",
+        "idVideo": "",
+        "logo": ""
+      },
+      {
+        "name": "Audiokiss (1080p)",
+        "url": "https://master.tucableip.com/audiokisstv/index.m3u8",
         "idVideo": "",
         "logo": ""
       },
@@ -218,6 +236,18 @@
         "logo": ""
       },
       {
+        "name": "Dmoda Channel (1080p)",
+        "url": "https://master.tucableip.com/dmoda/index.m3u8",
+        "idVideo": "",
+        "logo": ""
+      },
+      {
+        "name": "EL DEBER (1080p)",
+        "url": "https://master.tucableip.com/eldebertv/index.m3u8",
+        "idVideo": "",
+        "logo": ""
+      },
+      {
         "name": "En Vivo TV (1080p)",
         "url": "http://190.181.61.93:8000/play/1520/index.m3u8",
         "idVideo": "",
@@ -242,6 +272,12 @@
         "logo": ""
       },
       {
+        "name": "FTV (720p)",
+        "url": "https://master.tucableip.com/ftvhd/index.m3u8",
+        "idVideo": "",
+        "logo": ""
+      },
+      {
         "name": "Gigavision (720p)",
         "url": "https://tv2.bitstreaming.net:3576/multi_live/play.m3u8",
         "idVideo": "",
@@ -256,18 +292,6 @@
       {
         "name": "GoGoPlayTV (720p)",
         "url": "http://190.181.61.93:8000/play/a00d/index.m3u8",
-        "idVideo": "",
-        "logo": ""
-      },
-      {
-        "name": "Imperial TV (720p)",
-        "url": "https://tv.centaurychile.com/imperial/streams/EnCyCiwNLsqEQ2kv2852222720686498.m3u8",
-        "idVideo": "",
-        "logo": ""
-      },
-      {
-        "name": "La Exitosa TV Riberalta (720p)",
-        "url": "https://ares.disfrutaenlared.com:1936/exitosa/exitosa/playlist.m3u8",
         "idVideo": "",
         "logo": ""
       },
@@ -344,6 +368,12 @@
         "logo": ""
       },
       {
+        "name": "Red TV Shop (720p)",
+        "url": "https://master.tucableip.com/redtvshop/index.m3u8",
+        "idVideo": "",
+        "logo": ""
+      },
+      {
         "name": "Red Uno (1080p)",
         "url": "http://190.181.61.93:8000/play/a002/index.m3u8",
         "idVideo": "",
@@ -404,12 +434,6 @@
         "logo": ""
       },
       {
-        "name": "Sucremanta TV (1080p)",
-        "url": "https://183.giatvcdn.com/ssh101/ssh101/ok2026/playlist.m3u8",
-        "idVideo": "",
-        "logo": ""
-      },
-      {
         "name": "TDT Multimedia (720p)",
         "url": "https://video01.brascast.com/juan6318/juan6318/playlist.m3u8",
         "idVideo": "",
@@ -434,20 +458,26 @@
         "logo": ""
       },
       {
+        "name": "Tv Carigso (720p)",
+        "url": "https://183.giatvcdn.com/ssh101/ssh101/carigsotv2026/playlist.m3u8",
+        "idVideo": "",
+        "logo": ""
+      },
+      {
         "name": "TV Latina (1080p)",
         "url": "https://castv10.plugstreaming.com:19360/redtv/redtv.m3u8",
         "idVideo": "",
         "logo": ""
       },
       {
-        "name": "TV OFF (1080p)",
-        "url": "https://edge.enhdtv.com/tvoff/index.m3u8",
+        "name": "TV Latina (1080p)",
+        "url": "https://master.tucableip.com/tvlatina/index.m3u8",
         "idVideo": "",
         "logo": ""
       },
       {
-        "name": "TV Show Oruro (720p)",
-        "url": "http://tv.istbolivia.com:1935/tvshow/tvshow/playlist.m3u8",
+        "name": "TV OFF (1080p)",
+        "url": "https://edge.enhdtv.com/tvoff/index.m3u8",
         "idVideo": "",
         "logo": ""
       },
@@ -530,6 +560,12 @@
         "logo": ""
       },
       {
+        "name": "Univalle Televisión (1080p)",
+        "url": "https://master.tucableip.com/univalletv/playlist.m3u8",
+        "idVideo": "",
+        "logo": ""
+      },
+      {
         "name": "UniversidadMayordeSanAndres (1080p) [Not 24/7]",
         "url": "https://live.enhdtv.com:8081/8190/index.m3u8",
         "idVideo": "",
@@ -538,12 +574,6 @@
       {
         "name": "UPEA TV (720p)",
         "url": "http://190.181.61.93:8000/play/a00h/index.m3u8",
-        "idVideo": "",
-        "logo": ""
-      },
-      {
-        "name": "UPEA TV (720p)",
-        "url": "https://tvstream.upea.bo/hls/oSs0jSWumTFIIVY97559.m3u8",
         "idVideo": "",
         "logo": ""
       },
