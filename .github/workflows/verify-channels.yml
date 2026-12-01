@@ -29,10 +29,13 @@ jobs:
           node-version: 24
 
       - name: Ejecutar Tests
-        run: node --test tests/verify-channels.test.js
+        run: npm test
 
       - name: Ejecutar Verificación Masiva
         run: node scripts/verify-channels.js
+
+      - name: Validar salida
+        run: npm run validate
 
       - name: Publicar cambios en el JSON
         run: |
