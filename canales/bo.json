@@ -18,6 +18,12 @@
         "url": "https://tv.bitstreaming.net:3348/live/gigavisionlive.m3u8",
         "idVideo": "",
         "logo": ""
+      },
+      {
+        "name": "Señal LPZ",
+        "url": "https://tv2.bitstreaming.net:3576/live/gigavisionlplive.m3u8",
+        "idVideo": "",
+        "logo": ""
       }
     ]
   },
@@ -61,13 +67,30 @@
         "name": "ATB BOLIVIA",
         "url": "",
         "idVideo": "x84eirw",
-        "logo": "https://s1.dmcdn.net/u/1E8-X1h43r3Ao2gme/120x120"
+        "logo": "https://s2.dmcdn.net/u/1E8-X1h4P3PWNjEsU/120x120"
       },
       {
         "name": "Atb Cochabamba",
         "url": "",
         "idVideo": "x89sfvo",
-        "logo": "https://s1.dmcdn.net/u/1E8-X1h43r3Ao2gme/120x120"
+        "logo": "https://s2.dmcdn.net/u/1E8-X1h4P3PWNjEsU/120x120"
+      }
+    ]
+  },
+  {
+    "name": "BoliviaTV",
+    "signals": [
+      {
+        "name": "Sigue nuestra programación en 7.2",
+        "url": "",
+        "idVideo": "x9ny70y",
+        "logo": "https://s2.dmcdn.net/u/BVvRY1h4TVQB48v60/120x120"
+      },
+      {
+        "name": "Sigue nuestra programación en 7.1",
+        "url": "",
+        "idVideo": "x9nzqpo",
+        "logo": "https://s2.dmcdn.net/u/BVvRY1h4TVQB48v60/120x120"
       }
     ]
   },
@@ -78,24 +101,7 @@
         "name": "SCZ 4",
         "url": "",
         "idVideo": "xbzwtyy",
-        "logo": "https://s2.dmcdn.net/u/1KNmY1h48oOxlvIjb/120x120"
-      }
-    ]
-  },
-  {
-    "name": "BoliviaTV",
-    "signals": [
-      {
-        "name": "Sigue nuestra programación en 7.1",
-        "url": "",
-        "idVideo": "x9nzqpo",
-        "logo": "https://s1.dmcdn.net/u/BVvRY1h49Dtr3JfPZ/120x120"
-      },
-      {
-        "name": "Sigue nuestra programación en 7.2",
-        "url": "",
-        "idVideo": "x9ny70y",
-        "logo": "https://s2.dmcdn.net/u/BVvRY1h49Dtr3JfPZ/120x120"
+        "logo": "https://s1.dmcdn.net/u/1KNmY1h4TvlnvrCo7/120x120"
       }
     ]
   },
@@ -157,8 +163,8 @@
         "logo": ""
       },
       {
-        "name": "Bolivia TV (720p) [Not 24/7]",
-        "url": "https://hls.tvabierta.net/hls/boliviatv.m3u8",
+        "name": "Bolivia TV (576p)",
+        "url": "http://190.181.61.93:8000/play/a00u/index.m3u8",
         "idVideo": "",
         "logo": ""
       },
@@ -271,6 +277,12 @@
         "logo": ""
       },
       {
+        "name": "Gigavision (720p)",
+        "url": "https://tv2.bitstreaming.net:3576/multi_live/play.m3u8",
+        "idVideo": "",
+        "logo": ""
+      },
+      {
         "name": "Gigavision La Paz (1080p)",
         "url": "http://190.181.61.93:8000/play/a00i/index.m3u8",
         "idVideo": "",
@@ -325,6 +337,18 @@
         "logo": ""
       },
       {
+        "name": "PTV (720p)",
+        "url": "https://tv3.bitstreaming.net/hls/ptv-bolivia.m3u8",
+        "idVideo": "",
+        "logo": ""
+      },
+      {
+        "name": "RA Television (720p)",
+        "url": "https://183.giatvcdn.com/ssh101/ssh101/ratvbol/playlist.m3u8",
+        "idVideo": "",
+        "logo": ""
+      },
+      {
         "name": "Radio Centro (720p)",
         "url": "https://streamlov.alsolnet.com/grupocentrobo/live/playlist.m3u8",
         "idVideo": "",
@@ -349,6 +373,12 @@
         "logo": ""
       },
       {
+        "name": "Radio TV Mega (720p)",
+        "url": "https://183.giatvcdn.com/ssh101/ssh101/radiotvmega26/playlist.m3u8",
+        "idVideo": "",
+        "logo": ""
+      },
+      {
         "name": "Radio Universitaria San Andres (720p)",
         "url": "https://edge.enhdtv.com/8054/index.m3u8",
         "idVideo": "",
@@ -357,6 +387,12 @@
       {
         "name": "Red ADvenir TV (360p) [Not 24/7]",
         "url": "http://streamer1.streamhost.org:1935/salive/GMIredadvenirm/playlist.m3u8",
+        "idVideo": "",
+        "logo": ""
+      },
+      {
+        "name": "Red America TV (1080p)",
+        "url": "https://edge.enhdtv.com/redamerica/index.m3u8",
         "idVideo": "",
         "logo": ""
       },
@@ -421,6 +457,12 @@
         "logo": ""
       },
       {
+        "name": "Siglo XXI TV (576p)",
+        "url": "http://190.181.61.93:8000/play/a00b/index.m3u8",
+        "idVideo": "",
+        "logo": ""
+      },
+      {
         "name": "Sol TV (720p)",
         "url": "https://edge.enhdtv.com/soltv/index.m3u8",
         "idVideo": "",
@@ -433,8 +475,8 @@
         "logo": ""
       },
       {
-        "name": "Sucremanta TV (1080p)",
-        "url": "https://183.giatvcdn.com/ssh101/ssh101/ok2026/playlist.m3u8",
+        "name": "SPC Canal 15 (720p)",
+        "url": "https://tv.centaurychile.com/magicatv/streams/22AdscM3Y6Un17Zo4747081346569358.m3u8",
         "idVideo": "",
         "logo": ""
       },
@@ -463,6 +505,12 @@
         "logo": ""
       },
       {
+        "name": "Tv Carigso (720p)",
+        "url": "https://183.giatvcdn.com/ssh101/ssh101/carigsotv2026/playlist.m3u8",
+        "idVideo": "",
+        "logo": ""
+      },
+      {
         "name": "TV Latina (1080p)",
         "url": "https://castv10.plugstreaming.com:19360/redtv/redtv.m3u8",
         "idVideo": "",
@@ -481,8 +529,14 @@
         "logo": ""
       },
       {
-        "name": "TV Show Oruro (720p)",
-        "url": "http://tv.istbolivia.com:1935/tvshow/tvshow/playlist.m3u8",
+        "name": "TV Universitaria (720p)",
+        "url": "http://190.181.61.93:8000/play/a006/index.m3u8",
+        "idVideo": "",
+        "logo": ""
+      },
+      {
+        "name": "TVU Sucre (720p)",
+        "url": "http://190.181.61.93:8000/play/a008/index.m3u8",
         "idVideo": "",
         "logo": ""
       },
@@ -517,6 +571,12 @@
         "logo": ""
       },
       {
+        "name": "UMSA TVU LP (576p)",
+        "url": "http://190.181.61.93:8000/play/a00s/index.m3u8",
+        "idVideo": "",
+        "logo": ""
+      },
+      {
         "name": "Unifranz (720p)",
         "url": "https://edge.enhdtv.com/8192/index.m3u8",
         "idVideo": "",
@@ -535,14 +595,14 @@
         "logo": ""
       },
       {
-        "name": "Unitel Cochabamba (1080p)",
-        "url": "http://190.181.61.93:8000/play/1913/index.m3u8",
+        "name": "Unitel (1080p)",
+        "url": "http://190.181.61.93:8000/play/a00r/index.m3u8",
         "idVideo": "",
         "logo": ""
       },
       {
-        "name": "Unitel Cochabamba (720p)",
-        "url": "https://mdstrm.com/live-stream-playlist/691f2aeb5ac95d286c49af8d.m3u8",
+        "name": "Unitel Cochabamba (1080p)",
+        "url": "http://190.181.61.93:8000/play/1913/index.m3u8",
         "idVideo": "",
         "logo": ""
       },
@@ -553,14 +613,8 @@
         "logo": ""
       },
       {
-        "name": "Unitel La Paz (720p)",
-        "url": "https://mdstrm.com/live-stream-playlist/6928b14aaa768aad947bf65d.m3u8",
-        "idVideo": "",
-        "logo": ""
-      },
-      {
-        "name": "Unitel Santa Cruz (720p)",
-        "url": "https://mdstrm.com/live-stream-playlist/692b7e7ac84183fcf9e3462d.m3u8",
+        "name": "Unitel La Paz (576p)",
+        "url": "http://190.181.61.93:8000/play/a00t/index.m3u8",
         "idVideo": "",
         "logo": ""
       },
@@ -579,12 +633,6 @@
       {
         "name": "UPEA TV (720p)",
         "url": "http://190.181.61.93:8000/play/a00h/index.m3u8",
-        "idVideo": "",
-        "logo": ""
-      },
-      {
-        "name": "UPEA TV (720p)",
-        "url": "https://tvstream.upea.bo/hls/oSs0jSWumTFIIVY97559.m3u8",
         "idVideo": "",
         "logo": ""
       },
