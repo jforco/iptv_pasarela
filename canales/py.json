@@ -21,12 +21,6 @@
         "logo": ""
       },
       {
-        "name": "AGR FM TV (720p)",
-        "url": "https://tigocloud.desdeparaguay.net/agrtv/agrtv/playlist.m3u8",
-        "idVideo": "",
-        "logo": ""
-      },
-      {
         "name": "Alcance FM PLAY TV",
         "url": "https://video.wilohosting.com:19360/alcancefmtv/alcancefmtv.m3u8",
         "idVideo": "",
@@ -231,6 +225,12 @@
         "logo": ""
       },
       {
+        "name": "Radio TV El Arca del Pacto (1080p)",
+        "url": "https://video.wilohosting.com:19360/radiotvelarcadelpacto/radiotvelarcadelpacto.m3u8",
+        "idVideo": "",
+        "logo": ""
+      },
+      {
         "name": "RB TV (1080p)",
         "url": "https://video.hostingcaaguazu.com:19360/rbtv/rbtv.m3u8",
         "idVideo": "",
@@ -335,12 +335,6 @@
       {
         "name": "TV Camara (1080p)",
         "url": "http://45.170.130.224:8000/play/a03x/index.m3u8?hls",
-        "idVideo": "",
-        "logo": ""
-      },
-      {
-        "name": "TV Camara (1080p)",
-        "url": "http://158.172.217.18:8000/play/a00m/index.m3u8",
         "idVideo": "",
         "logo": ""
       },
