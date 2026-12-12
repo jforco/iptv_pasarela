@@ -3,12 +3,6 @@
     "name": "Otros Canales",
     "signals": [
       {
-        "name": "4DmásNoticias TV (1080p) [Not 24/7]",
-        "url": "https://rds3.desdeparaguay.net/4dmasnoticiastv/4dmasnoticiastv/playlist.m3u8",
-        "idVideo": "",
-        "logo": ""
-      },
-      {
         "name": "5Dias TV",
         "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/13.m3u8",
         "idVideo": "",
@@ -75,8 +69,8 @@
         "logo": ""
       },
       {
-        "name": "Del Rey TV (1080p)",
-        "url": "https://video.hostingcaaguazu.com:19360/delreytv/delreytv.m3u8",
+        "name": "Cosmos TV (720p)",
+        "url": "https://video.hostingcaaguazu.com:19360/cosmostv/cosmostv.m3u8",
         "idVideo": "",
         "logo": ""
       },
@@ -183,6 +177,12 @@
         "logo": ""
       },
       {
+        "name": "Radio Colmenar 92.5 FM",
+        "url": "https://tvdatta.com:3041/live/colmenarlive.m3u8",
+        "idVideo": "",
+        "logo": ""
+      },
+      {
         "name": "Radio Guaira TV",
         "url": "https://tvdatta.com:3991/live/guairatvlive.m3u8",
         "idVideo": "",
@@ -197,6 +197,12 @@
       {
         "name": "RCC TV (1080p) [Not 24/7]",
         "url": "https://copacoradios.desdeparaguay.net/rcctv/rcctv/playlist.m3u8?admin=nacion",
+        "idVideo": "",
+        "logo": ""
+      },
+      {
+        "name": "Red Digital (1080p) [Not 24/7]",
+        "url": "https://video.hostingcaaguazu.com:19360/reddigitalsanpedro/reddigitalsanpedro.m3u8",
         "idVideo": "",
         "logo": ""
       },
