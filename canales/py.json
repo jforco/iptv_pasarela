@@ -21,12 +21,6 @@
         "logo": ""
       },
       {
-        "name": "AGR FM TV (720p)",
-        "url": "https://tigocloud.desdeparaguay.net/agrtv/agrtv/playlist.m3u8",
-        "idVideo": "",
-        "logo": ""
-      },
-      {
         "name": "America Paraguay",
         "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/83.m3u8",
         "idVideo": "",
@@ -51,8 +45,8 @@
         "logo": ""
       },
       {
-        "name": "Canal 5 TV Max (1080p)",
-        "url": "https://tvmaxsa.com.py/hls/FB-430927919930380-0-AbzjnbAzAIR0NaFg.m3u8",
+        "name": "Canal 8 C&C Producciones",
+        "url": "https://video.hostingcaaguazu.com:19360/canal8cvs/canal8cvs.m3u8",
         "idVideo": "",
         "logo": ""
       },
@@ -83,12 +77,6 @@
       {
         "name": "Del Rey TV (1080p)",
         "url": "https://video.hostingcaaguazu.com:19360/delreytv/delreytv.m3u8",
-        "idVideo": "",
-        "logo": ""
-      },
-      {
-        "name": "Dismar Radio TV (720p)",
-        "url": "https://rds3.desdeparaguay.net/dismartv/dismartv/playlist.m3u8",
         "idVideo": "",
         "logo": ""
       },
@@ -166,12 +154,6 @@
       },
       {
         "name": "Paravision",
-        "url": "http://45.170.130.224:8000/play/a032/index.m3u8?hls",
-        "idVideo": "",
-        "logo": ""
-      },
-      {
-        "name": "Paravision",
         "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/120.m3u8",
         "idVideo": "",
         "logo": ""
@@ -201,6 +183,12 @@
         "logo": ""
       },
       {
+        "name": "Radio San Cristobal 88.7 FM",
+        "url": "https://video.wilohosting.com:19360/sancristobalfm/sancristobalfm.m3u8",
+        "idVideo": "",
+        "logo": ""
+      },
+      {
         "name": "Radio TV El Arca del Pacto (1080p)",
         "url": "https://video.wilohosting.com:19360/radiotvelarcadelpacto/radiotvelarcadelpacto.m3u8",
         "idVideo": "",
@@ -213,26 +201,8 @@
         "logo": ""
       },
       {
-        "name": "Red Digital (1080p) [Not 24/7]",
-        "url": "https://video.hostingcaaguazu.com:19360/reddigitalsanpedro/reddigitalsanpedro.m3u8",
-        "idVideo": "",
-        "logo": ""
-      },
-      {
-        "name": "Red Interior TV",
-        "url": "https://video.wilohosting.com:19360/redinteriortv/redinteriortv.m3u8",
-        "idVideo": "",
-        "logo": ""
-      },
-      {
         "name": "Regional TV Yaguaron (1080p)",
         "url": "https://video.hostingcaaguazu.com:19360/regionaltv/regionaltv.m3u8",
-        "idVideo": "",
-        "logo": ""
-      },
-      {
-        "name": "República TV (720p)",
-        "url": "https://rds3.desdeparaguay.net/republicatv/republicatv/playlist.m3u8",
         "idVideo": "",
         "logo": ""
       },
@@ -257,12 +227,6 @@
       {
         "name": "Suceso TV (720p) [Not 24/7]",
         "url": "https://live.enhdtv.com:8081/8060/index.m3u8",
-        "idVideo": "",
-        "logo": ""
-      },
-      {
-        "name": "SUR TV Itapua",
-        "url": "http://45.170.130.224:8000/play/a036/index.m3u8?hls",
         "idVideo": "",
         "logo": ""
       },
@@ -297,18 +261,6 @@
         "logo": ""
       },
       {
-        "name": "TV Aire",
-        "url": "https://video.hostingcaaguazu.com:19360/tvairepy/tvairepy.m3u8",
-        "idVideo": "",
-        "logo": ""
-      },
-      {
-        "name": "TV Camara (1080p)",
-        "url": "http://45.170.130.224:8000/play/a03x/index.m3u8?hls",
-        "idVideo": "",
-        "logo": ""
-      },
-      {
         "name": "TV Camara (1080p)",
         "url": "http://158.172.217.18:8000/play/a00m/index.m3u8",
         "idVideo": "",
@@ -317,12 +269,6 @@
       {
         "name": "TV Camara",
         "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/119.m3u8",
-        "idVideo": "",
-        "logo": ""
-      },
-      {
-        "name": "TV Canindeyu (1080p)",
-        "url": "https://video.hostingcaaguazu.com:19360/tvcanindeyu/tvcanindeyu.m3u8",
         "idVideo": "",
         "logo": ""
       },
