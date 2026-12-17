@@ -56,7 +56,7 @@
         "name": "ATB BOLIVIA",
         "url": "",
         "idVideo": "x84eirw",
-        "logo": "https://s2.dmcdn.net/u/1E8-X1h8h24Ly9dDn/120x120"
+        "logo": "https://s1.dmcdn.net/u/1E8-X1h8h24Ly9dDn/120x120"
       },
       {
         "name": "Atb Cochabamba",
@@ -73,19 +73,19 @@
         "name": "La Paz 3",
         "url": "",
         "idVideo": "xbzxr3y",
-        "logo": "https://s2.dmcdn.net/u/1KNmY1h8qEP696zuE/120x120"
+        "logo": "https://s2.dmcdn.net/u/1KNmY1h8wJRnnmIl4/120x120"
       },
       {
         "name": "CBBA 6",
         "url": "",
         "idVideo": "xc5da5y",
-        "logo": "https://s2.dmcdn.net/u/1KNmY1h8qEP696zuE/120x120"
+        "logo": "https://s2.dmcdn.net/u/1KNmY1h8wJRnnmIl4/120x120"
       },
       {
         "name": "SCZ 4",
         "url": "",
         "idVideo": "xbzwtyy",
-        "logo": "https://s1.dmcdn.net/u/1KNmY1h8qEP696zuE/120x120"
+        "logo": "https://s2.dmcdn.net/u/1KNmY1h8wJRnnmIl4/120x120"
       }
     ]
   },
@@ -96,19 +96,19 @@
         "name": "URUPABOL",
         "url": "",
         "idVideo": "xc4b622",
-        "logo": "https://s2.dmcdn.net/u/BVvRY1h8q6m_fVtks/120x120"
+        "logo": "https://s1.dmcdn.net/u/BVvRY1h8uZd0Hxm99/120x120"
       },
       {
         "name": "Sigue nuestra programación en 7.1",
         "url": "",
         "idVideo": "x9nzqpo",
-        "logo": "https://s1.dmcdn.net/u/BVvRY1h8q6m_fVtks/120x120"
+        "logo": "https://s1.dmcdn.net/u/BVvRY1h8uZd0Hxm99/120x120"
       },
       {
         "name": "Sigue nuestra programación en 7.2",
         "url": "",
         "idVideo": "x9ny70y",
-        "logo": "https://s2.dmcdn.net/u/BVvRY1h8q6m_fVtks/120x120"
+        "logo": "https://s1.dmcdn.net/u/BVvRY1h8uZd0Hxm99/120x120"
       }
     ]
   },
@@ -184,12 +184,6 @@
       {
         "name": "Canal Guia ABE (1080p)",
         "url": "http://190.181.61.93:8000/play/a00q/index.m3u8",
-        "idVideo": "",
-        "logo": ""
-      },
-      {
-        "name": "CEACOM TV (1080p) [Not 24/7]",
-        "url": "https://eu1.servers10.com:8081/ceacom/index.m3u8",
         "idVideo": "",
         "logo": ""
       },
@@ -290,12 +284,6 @@
         "logo": ""
       },
       {
-        "name": "Imperial TV (720p)",
-        "url": "https://tv.centaurychile.com/imperial/streams/EnCyCiwNLsqEQ2kv2852222720686498.m3u8",
-        "idVideo": "",
-        "logo": ""
-      },
-      {
         "name": "La Exitosa TV Riberalta (720p)",
         "url": "https://ares.disfrutaenlared.com:1936/exitosa/exitosa/playlist.m3u8",
         "idVideo": "",
@@ -338,26 +326,8 @@
         "logo": ""
       },
       {
-        "name": "Radio Clasica TV (720p)",
-        "url": "https://ares.disfrutaenlared.com:1936/clasica/clasica/playlist.m3u8",
-        "idVideo": "",
-        "logo": ""
-      },
-      {
         "name": "Radio Kollasuyo (720p)",
         "url": "https://azura2.bitstreaming.net/hls/kollasuyo3/live.m3u8",
-        "idVideo": "",
-        "logo": ""
-      },
-      {
-        "name": "Radio Mega TV Amazonia (720p)",
-        "url": "https://ares.disfrutaenlared.com:1936/megatv/megatv/playlist.m3u8",
-        "idVideo": "",
-        "logo": ""
-      },
-      {
-        "name": "Radio TV Mega (720p)",
-        "url": "https://183.giatvcdn.com/ssh101/ssh101/radiotvmega26/playlist.m3u8",
         "idVideo": "",
         "logo": ""
       },
@@ -394,12 +364,6 @@
       {
         "name": "Red Uno (1080p)",
         "url": "http://190.181.61.93:8000/play/a002/index.m3u8",
-        "idVideo": "",
-        "logo": ""
-      },
-      {
-        "name": "Red Uno (720p)",
-        "url": "https://tv.centaurychile.com/interactiva/streams/KIgB6QvZ0L8XaSLd3211668845221245.m3u8",
         "idVideo": "",
         "logo": ""
       },
@@ -446,18 +410,6 @@
         "logo": ""
       },
       {
-        "name": "SPC Canal 15 (1080p)",
-        "url": "https://183.giatvcdn.com/giatv/giatv-1762252013SPC/1762252013SPC/playlist.m3u8",
-        "idVideo": "",
-        "logo": ""
-      },
-      {
-        "name": "TDT Multimedia (720p)",
-        "url": "https://video01.brascast.com/juan6318/juan6318/playlist.m3u8",
-        "idVideo": "",
-        "logo": ""
-      },
-      {
         "name": "Tigo Sports (720p) [Geo-blocked]",
         "url": "https://dipdxjic51jcl.cloudfront.net/out/v1/81f769d780694be488d85811331c8a4f/index.m3u8",
         "idVideo": "",
@@ -478,12 +430,6 @@
       {
         "name": "TV Latina (1080p)",
         "url": "https://castv10.plugstreaming.com:19360/redtv/redtv.m3u8",
-        "idVideo": "",
-        "logo": ""
-      },
-      {
-        "name": "TV Latina (1080p)",
-        "url": "https://master.tucableip.com/tvlatina/index.m3u8",
         "idVideo": "",
         "logo": ""
       },
@@ -566,20 +512,8 @@
         "logo": ""
       },
       {
-        "name": "Unitel Cochabamba (720p)",
-        "url": "https://mdstrm.com/live-stream-playlist/691f2aeb5ac95d286c49af8d.m3u8",
-        "idVideo": "",
-        "logo": ""
-      },
-      {
         "name": "Unitel La Paz (1080p)",
         "url": "http://190.181.61.93:8000/play/1910/index.m3u8",
-        "idVideo": "",
-        "logo": ""
-      },
-      {
-        "name": "Unitel La Paz (720p)",
-        "url": "https://mdstrm.com/live-stream-playlist/6928b14aaa768aad947bf65d.m3u8",
         "idVideo": "",
         "logo": ""
       },
@@ -598,6 +532,12 @@
       {
         "name": "UPEA TV (720p)",
         "url": "http://190.181.61.93:8000/play/a00h/index.m3u8",
+        "idVideo": "",
+        "logo": ""
+      },
+      {
+        "name": "UPEA TV (720p)",
+        "url": "https://tvstream.upea.bo/hls/oSs0jSWumTFIIVY97559.m3u8",
         "idVideo": "",
         "logo": ""
       },
@@ -626,62 +566,8 @@
         "logo": ""
       },
       {
-        "name": "Bolivia Punto TV (1080p)",
-        "url": "https://183.giatvcdn.com/ssh101/ssh101/bolivia2027/chunks.m3u8",
-        "idVideo": "",
-        "logo": ""
-      },
-      {
         "name": "GoGoPlayTV (1080p)",
         "url": "https://183.giatvcdn.com/giatv/giatv-NEOGOGOPLAY/NEOGOGOPLAY/playlist.m3u8",
-        "idVideo": "",
-        "logo": ""
-      },
-      {
-        "name": "ATB (1080p)",
-        "url": "http://186.33.57.100:8000/play/a2sm/index.m3u8",
-        "idVideo": "",
-        "logo": ""
-      },
-      {
-        "name": "Entel Gol+ (1080p)",
-        "url": "http://186.33.57.100:8000/play/a2il/index.m3u8",
-        "idVideo": "",
-        "logo": ""
-      },
-      {
-        "name": "PAT (576p)",
-        "url": "http://186.33.57.100:8000/play/a1vm/index.m3u8",
-        "idVideo": "",
-        "logo": ""
-      },
-      {
-        "name": "RTP (1080p)",
-        "url": "http://186.33.57.100:8000/play/a2sn/index.m3u8",
-        "idVideo": "",
-        "logo": ""
-      },
-      {
-        "name": "RedADvenir TV (1080p)",
-        "url": "http://186.33.57.100:8000/play/a2q0/index.m3u8",
-        "idVideo": "",
-        "logo": ""
-      },
-      {
-        "name": "Tigo Sports (1080p)",
-        "url": "http://186.33.57.100:8000/play/a27r/index.m3u8",
-        "idVideo": "",
-        "logo": ""
-      },
-      {
-        "name": "Tigo Sports (1080p)",
-        "url": "http://186.33.57.100:8000/play/a1vl/index.m3u8",
-        "idVideo": "",
-        "logo": ""
-      },
-      {
-        "name": "Tigo Sports (1080p)",
-        "url": "http://186.33.57.100:8000/play/a2dt/index.m3u8",
         "idVideo": "",
         "logo": ""
       },
@@ -718,24 +604,6 @@
       {
         "name": "Conectatel TV (720p)",
         "url": "https://edge.enhdtv.com/conectatel/index.m3u8",
-        "idVideo": "",
-        "logo": ""
-      },
-      {
-        "name": "Poder de Dios TV (1080p)",
-        "url": "http://186.33.57.100:8000/play/a2h1/index.m3u8",
-        "idVideo": "",
-        "logo": ""
-      },
-      {
-        "name": "Red Uno (1080p)",
-        "url": "http://186.33.57.100:8000/play/a2h3/index.m3u8",
-        "idVideo": "",
-        "logo": ""
-      },
-      {
-        "name": "Tigo Sports (1080p)",
-        "url": "http://186.33.57.100:8000/play/a1az/index.m3u8",
         "idVideo": "",
         "logo": ""
       },
