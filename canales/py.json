@@ -57,12 +57,6 @@
         "logo": ""
       },
       {
-        "name": "Canal 8 C&C Producciones",
-        "url": "https://video.hostingcaaguazu.com:19360/canal8cvs/canal8cvs.m3u8",
-        "idVideo": "",
-        "logo": ""
-      },
-      {
         "name": "Canal Pro",
         "url": "https://www.desde-paraguay.com/pro.m3u8",
         "idVideo": "",
@@ -117,12 +111,6 @@
         "logo": ""
       },
       {
-        "name": "Next HD (480p)",
-        "url": "https://live.enhdtv.com:19360/nexthd/nexthd.m3u8",
-        "idVideo": "",
-        "logo": ""
-      },
-      {
         "name": "Occidental TV",
         "url": "https://video.wilohosting.com:19360/occidentaltv/occidentaltv.m3u8",
         "idVideo": "",
@@ -167,6 +155,12 @@
       {
         "name": "Radio San Cristobal 88.7 FM",
         "url": "https://video.wilohosting.com:19360/sancristobalfm/sancristobalfm.m3u8",
+        "idVideo": "",
+        "logo": ""
+      },
+      {
+        "name": "Red Digital (1080p) [Not 24/7]",
+        "url": "https://video.hostingcaaguazu.com:19360/reddigitalsanpedro/reddigitalsanpedro.m3u8",
         "idVideo": "",
         "logo": ""
       },
@@ -257,6 +251,12 @@
       {
         "name": "TV Camara",
         "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/119.m3u8",
+        "idVideo": "",
+        "logo": ""
+      },
+      {
+        "name": "TV Canindeyu (1080p)",
+        "url": "https://video.hostingcaaguazu.com:19360/tvcanindeyu/tvcanindeyu.m3u8",
         "idVideo": "",
         "logo": ""
       },
