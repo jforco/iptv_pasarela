@@ -50,19 +50,48 @@
     ]
   },
   {
+    "name": "BoliviaTV",
+    "signals": [
+      {
+        "name": "URUPABOL",
+        "url": "",
+        "idVideo": "xc4b622",
+        "logo": "https://s1.dmcdn.net/u/BVvRY1h9TA_rREa-1/120x120"
+      },
+      {
+        "name": "Sigue nuestra programación en 7.1",
+        "url": "",
+        "idVideo": "x9nzqpo",
+        "logo": "https://s1.dmcdn.net/u/BVvRY1h9TA_rREa-1/120x120"
+      },
+      {
+        "name": "Sigue nuestra programación en 7.2",
+        "url": "",
+        "idVideo": "x9ny70y",
+        "logo": "https://s2.dmcdn.net/u/BVvRY1h9TA_rREa-1/120x120"
+      }
+    ]
+  },
+  {
     "name": "Red Uno",
     "signals": [
+      {
+        "name": "CBBA 6",
+        "url": "",
+        "idVideo": "xc5da5y",
+        "logo": "https://s2.dmcdn.net/u/1KNmY1h9TXQKRo_6R/120x120"
+      },
       {
         "name": "La Paz 3",
         "url": "",
         "idVideo": "xbzxr3y",
-        "logo": "https://s1.dmcdn.net/u/1KNmY1h9Q7CRIsAr6/120x120"
+        "logo": "https://s1.dmcdn.net/u/1KNmY1h9TXQKRo_6R/120x120"
       },
       {
         "name": "SCZ 4",
         "url": "",
         "idVideo": "xbzwtyy",
-        "logo": "https://s2.dmcdn.net/u/1KNmY1h9Q7CRIsAr6/120x120"
+        "logo": "https://s2.dmcdn.net/u/1KNmY1h9TXQKRo_6R/120x120"
       }
     ]
   },
@@ -70,39 +99,16 @@
     "name": "ATB Bolivia",
     "signals": [
       {
-        "name": "ATB BOLIVIA",
-        "url": "",
-        "idVideo": "x84eirw",
-        "logo": "https://s1.dmcdn.net/u/1E8-X1h9M8IOq1j2P/120x120"
-      },
-      {
         "name": "Atb Cochabamba",
         "url": "",
         "idVideo": "x89sfvo",
-        "logo": "https://s1.dmcdn.net/u/1E8-X1h9M8IOq1j2P/120x120"
-      }
-    ]
-  },
-  {
-    "name": "BoliviaTV",
-    "signals": [
-      {
-        "name": "URUPABOL",
-        "url": "",
-        "idVideo": "xc4b622",
-        "logo": "https://s2.dmcdn.net/u/BVvRY1h9RIRwjrl92/120x120"
+        "logo": "https://s1.dmcdn.net/u/1E8-X1h9U8G813PWG/120x120"
       },
       {
-        "name": "Sigue nuestra programación en 7.1",
+        "name": "ATB BOLIVIA",
         "url": "",
-        "idVideo": "x9nzqpo",
-        "logo": "https://s2.dmcdn.net/u/BVvRY1h9RIRwjrl92/120x120"
-      },
-      {
-        "name": "Sigue nuestra programación en 7.2",
-        "url": "",
-        "idVideo": "x9ny70y",
-        "logo": "https://s1.dmcdn.net/u/BVvRY1h9RIRwjrl92/120x120"
+        "idVideo": "x84eirw",
+        "logo": "https://s2.dmcdn.net/u/1E8-X1h9U8G813PWG/120x120"
       }
     ]
   },
@@ -326,12 +332,6 @@
         "logo": ""
       },
       {
-        "name": "RA Television (720p)",
-        "url": "https://183.giatvcdn.com/ssh101/ssh101/ratvbol/playlist.m3u8",
-        "idVideo": "",
-        "logo": ""
-      },
-      {
         "name": "Radio Centro (720p)",
         "url": "https://streamlov.alsolnet.com/grupocentrobo/live/playlist.m3u8",
         "idVideo": "",
@@ -452,20 +452,8 @@
         "logo": ""
       },
       {
-        "name": "SPC Canal 15 (720p)",
-        "url": "https://tv.centaurychile.com/magicatv/streams/22AdscM3Y6Un17Zo4747081346569358.m3u8",
-        "idVideo": "",
-        "logo": ""
-      },
-      {
         "name": "TDT Multimedia (720p)",
         "url": "https://video01.brascast.com/juan6318/juan6318/playlist.m3u8",
-        "idVideo": "",
-        "logo": ""
-      },
-      {
-        "name": "TELE 6 (1080p)",
-        "url": "https://183.giatvcdn.com/ssh101/ssh101/tele6/playlist.m3u8",
         "idVideo": "",
         "logo": ""
       },
@@ -502,12 +490,6 @@
       {
         "name": "TV OFF (1080p)",
         "url": "https://edge.enhdtv.com/tvoff/index.m3u8",
-        "idVideo": "",
-        "logo": ""
-      },
-      {
-        "name": "TV Show Oruro (720p)",
-        "url": "http://tv.istbolivia.com:1935/tvshow/tvshow/playlist.m3u8",
         "idVideo": "",
         "logo": ""
       },
@@ -596,12 +578,6 @@
         "logo": ""
       },
       {
-        "name": "Unitel Santa Cruz (720p)",
-        "url": "https://mdstrm.com/live-stream-playlist/692b7e7ac84183fcf9e3462d.m3u8",
-        "idVideo": "",
-        "logo": ""
-      },
-      {
         "name": "Univalle Televisión (1080p)",
         "url": "https://master.tucableip.com/univalletv/playlist.m3u8",
         "idVideo": "",
@@ -616,6 +592,12 @@
       {
         "name": "UPEA TV (720p)",
         "url": "http://190.181.61.93:8000/play/a00h/index.m3u8",
+        "idVideo": "",
+        "logo": ""
+      },
+      {
+        "name": "UPEA TV (720p)",
+        "url": "https://tvstream.upea.bo/hls/oSs0jSWumTFIIVY97559.m3u8",
         "idVideo": "",
         "logo": ""
       },
