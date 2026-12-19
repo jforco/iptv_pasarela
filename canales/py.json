@@ -45,12 +45,6 @@
         "logo": ""
       },
       {
-        "name": "Canal 5 TV Max (1080p)",
-        "url": "https://tvmaxsa.com.py/hls/FB-430927919930380-0-AbzjnbAzAIR0NaFg.m3u8",
-        "idVideo": "",
-        "logo": ""
-      },
-      {
         "name": "Canal 8 C&C Producciones",
         "url": "https://video.hostingcaaguazu.com:19360/canal8cvs/canal8cvs.m3u8",
         "idVideo": "",
@@ -111,12 +105,6 @@
         "logo": ""
       },
       {
-        "name": "Oviedo TV",
-        "url": "https://video.wilohosting.com:19360/oviedotv/oviedotv.m3u8",
-        "idVideo": "",
-        "logo": ""
-      },
-      {
         "name": "Paraguay TV (1080p)",
         "url": "https://stream.paraguaytv.gov.py/memfs/bbe36fed-9b49-4d1d-adaa-4bd6d1b2e386.m3u8",
         "idVideo": "",
@@ -149,6 +137,12 @@
       {
         "name": "Radio San Cristobal 88.7 FM",
         "url": "https://video.wilohosting.com:19360/sancristobalfm/sancristobalfm.m3u8",
+        "idVideo": "",
+        "logo": ""
+      },
+      {
+        "name": "Red Digital (1080p) [Not 24/7]",
+        "url": "https://video.hostingcaaguazu.com:19360/reddigitalsanpedro/reddigitalsanpedro.m3u8",
         "idVideo": "",
         "logo": ""
       },
@@ -195,6 +189,12 @@
         "logo": ""
       },
       {
+        "name": "Telefuturo (1080p)",
+        "url": "http://158.172.217.18:8000/play/a0ns/index.m3u8",
+        "idVideo": "",
+        "logo": ""
+      },
+      {
         "name": "Trece",
         "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/82.m3u8",
         "idVideo": "",
@@ -225,6 +225,12 @@
         "logo": ""
       },
       {
+        "name": "TV Camara (1080p)",
+        "url": "http://158.172.217.18:8000/play/a00m/index.m3u8",
+        "idVideo": "",
+        "logo": ""
+      },
+      {
         "name": "TV Camara",
         "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/119.m3u8",
         "idVideo": "",
@@ -239,6 +245,12 @@
       {
         "name": "UnionTV (1080p)",
         "url": "https://tigocloud.desdeparaguay.net/800tv/800tv/playlist.m3u8",
+        "idVideo": "",
+        "logo": ""
+      },
+      {
+        "name": "UniRadio TV (1080p)",
+        "url": "https://video.hostingcaaguazu.com:19360/uniradiotv/uniradiotv.m3u8",
         "idVideo": "",
         "logo": ""
       }
