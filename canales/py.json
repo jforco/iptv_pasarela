@@ -21,12 +21,6 @@
         "logo": ""
       },
       {
-        "name": "AGR FM TV (720p)",
-        "url": "https://tigocloud.desdeparaguay.net/agrtv/agrtv/playlist.m3u8",
-        "idVideo": "",
-        "logo": ""
-      },
-      {
         "name": "Alcance FM PLAY TV",
         "url": "https://video.wilohosting.com:19360/alcancefmtv/alcancefmtv.m3u8",
         "idVideo": "",
@@ -47,6 +41,12 @@
       {
         "name": "CAD TV",
         "url": "https://videoserver.tmcreativos.com:19360/dcsajkpvrh/dcsajkpvrh.m3u8",
+        "idVideo": "",
+        "logo": ""
+      },
+      {
+        "name": "Canal 5 TV Max (1080p)",
+        "url": "https://tvmaxsa.com.py/hls/FB-430927919930380-0-AbzjnbAzAIR0NaFg.m3u8",
         "idVideo": "",
         "logo": ""
       },
@@ -141,12 +141,6 @@
         "logo": ""
       },
       {
-        "name": "Popu TV (1080p)",
-        "url": "https://copacogen.desdeparaguay.net/universotv/universotv_py_alta/playlist.m3u8?admin=nacion",
-        "idVideo": "",
-        "logo": ""
-      },
-      {
         "name": "Radio Colmenar 92.5 FM",
         "url": "https://tvdatta.com:3041/live/colmenarlive.m3u8",
         "idVideo": "",
@@ -167,6 +161,12 @@
       {
         "name": "Red Digital (1080p) [Not 24/7]",
         "url": "https://video.hostingcaaguazu.com:19360/reddigitalsanpedro/reddigitalsanpedro.m3u8",
+        "idVideo": "",
+        "logo": ""
+      },
+      {
+        "name": "Red Interior TV",
+        "url": "https://video.wilohosting.com:19360/redinteriortv/redinteriortv.m3u8",
         "idVideo": "",
         "logo": ""
       },
@@ -257,12 +257,6 @@
       {
         "name": "Unicanal",
         "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/72.m3u8",
-        "idVideo": "",
-        "logo": ""
-      },
-      {
-        "name": "UnionTV (1080p)",
-        "url": "https://tigocloud.desdeparaguay.net/800tv/800tv/playlist.m3u8",
         "idVideo": "",
         "logo": ""
       },
