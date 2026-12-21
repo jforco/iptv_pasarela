@@ -27,12 +27,6 @@
         "logo": ""
       },
       {
-        "name": "Alcance FM PLAY TV",
-        "url": "https://video.wilohosting.com:19360/alcancefmtv/alcancefmtv.m3u8",
-        "idVideo": "",
-        "logo": ""
-      },
-      {
         "name": "America Paraguay",
         "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/83.m3u8",
         "idVideo": "",
@@ -63,20 +57,8 @@
         "logo": ""
       },
       {
-        "name": "Canal Pro",
-        "url": "https://www.desde-paraguay.com/pro.m3u8",
-        "idVideo": "",
-        "logo": ""
-      },
-      {
         "name": "Cosmos TV (720p)",
         "url": "https://video.hostingcaaguazu.com:19360/cosmostv/cosmostv.m3u8",
-        "idVideo": "",
-        "logo": ""
-      },
-      {
-        "name": "Del Rey TV (1080p)",
-        "url": "https://video.hostingcaaguazu.com:19360/delreytv/delreytv.m3u8",
         "idVideo": "",
         "logo": ""
       },
@@ -117,26 +99,8 @@
         "logo": ""
       },
       {
-        "name": "Next HD (480p)",
-        "url": "https://live.enhdtv.com:19360/nexthd/nexthd.m3u8",
-        "idVideo": "",
-        "logo": ""
-      },
-      {
         "name": "Oasis TV (720p)",
         "url": "https://video.hostingcaaguazu.com:19360/oasistv/oasistv.m3u8",
-        "idVideo": "",
-        "logo": ""
-      },
-      {
-        "name": "Occidental TV",
-        "url": "https://video.wilohosting.com:19360/occidentaltv/occidentaltv.m3u8",
-        "idVideo": "",
-        "logo": ""
-      },
-      {
-        "name": "Oviedo TV",
-        "url": "https://video.wilohosting.com:19360/oviedotv/oviedotv.m3u8",
         "idVideo": "",
         "logo": ""
       },
@@ -167,30 +131,6 @@
       {
         "name": "Radio San Cristobal 88.7 FM",
         "url": "https://video.wilohosting.com:19360/sancristobalfm/sancristobalfm.m3u8",
-        "idVideo": "",
-        "logo": ""
-      },
-      {
-        "name": "Red Digital (1080p) [Not 24/7]",
-        "url": "https://video.hostingcaaguazu.com:19360/reddigitalsanpedro/reddigitalsanpedro.m3u8",
-        "idVideo": "",
-        "logo": ""
-      },
-      {
-        "name": "Red Interior TV",
-        "url": "https://video.wilohosting.com:19360/redinteriortv/redinteriortv.m3u8",
-        "idVideo": "",
-        "logo": ""
-      },
-      {
-        "name": "Regional TV Yaguaron (1080p)",
-        "url": "https://video.hostingcaaguazu.com:19360/regionaltv/regionaltv.m3u8",
-        "idVideo": "",
-        "logo": ""
-      },
-      {
-        "name": "Senado TV (576p)",
-        "url": "https://vid.hls.protv.ro/liveibu6/liveibu6_highw/index.m3u8?1",
         "idVideo": "",
         "logo": ""
       },
