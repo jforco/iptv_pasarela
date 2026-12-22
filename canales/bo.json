@@ -50,25 +50,19 @@
     ]
   },
   {
-    "name": "BoliviaTV",
+    "name": "ATB Bolivia",
     "signals": [
       {
-        "name": "URUPABOL",
+        "name": "ATB BOLIVIA",
         "url": "",
-        "idVideo": "xc4b622",
-        "logo": "https://s2.dmcdn.net/u/BVvRY1hAd2lmm8FgT/120x120"
+        "idVideo": "x84eirw",
+        "logo": "https://s2.dmcdn.net/u/1E8-X1hAgO_Hflryq/120x120"
       },
       {
-        "name": "Sigue nuestra programación en 7.2",
+        "name": "Atb Cochabamba",
         "url": "",
-        "idVideo": "x9ny70y",
-        "logo": "https://s2.dmcdn.net/u/BVvRY1hAd2lmm8FgT/120x120"
-      },
-      {
-        "name": "Sigue nuestra programación en 7.1",
-        "url": "",
-        "idVideo": "x9nzqpo",
-        "logo": "https://s1.dmcdn.net/u/BVvRY1hAd2lmm8FgT/120x120"
+        "idVideo": "x89sfvo",
+        "logo": "https://s1.dmcdn.net/u/1E8-X1hAgO_Hflryq/120x120"
       }
     ]
   },
@@ -79,36 +73,42 @@
         "name": "La Paz 3",
         "url": "",
         "idVideo": "xbzxr3y",
-        "logo": "https://s1.dmcdn.net/u/1KNmY1hAbhyAmDEwP/120x120"
+        "logo": "https://s2.dmcdn.net/u/1KNmY1hAieyzaozY1/120x120"
       },
       {
         "name": "CBBA 6",
         "url": "",
         "idVideo": "xc5da5y",
-        "logo": "https://s1.dmcdn.net/u/1KNmY1hAbhyAmDEwP/120x120"
+        "logo": "https://s1.dmcdn.net/u/1KNmY1hAieyzaozY1/120x120"
       },
       {
         "name": "SCZ 4",
         "url": "",
         "idVideo": "xbzwtyy",
-        "logo": "https://s2.dmcdn.net/u/1KNmY1hAbhyAmDEwP/120x120"
+        "logo": "https://s1.dmcdn.net/u/1KNmY1hAieyzaozY1/120x120"
       }
     ]
   },
   {
-    "name": "ATB Bolivia",
+    "name": "BoliviaTV",
     "signals": [
       {
-        "name": "ATB BOLIVIA",
+        "name": "URUPABOL",
         "url": "",
-        "idVideo": "x84eirw",
-        "logo": "https://s1.dmcdn.net/u/1E8-X1hAcZXh0Jv4p/120x120"
+        "idVideo": "xc4b622",
+        "logo": "https://s2.dmcdn.net/u/BVvRY1hAiDq49T1Pg/120x120"
       },
       {
-        "name": "Atb Cochabamba",
+        "name": "Sigue nuestra programación en 7.2",
         "url": "",
-        "idVideo": "x89sfvo",
-        "logo": "https://s1.dmcdn.net/u/1E8-X1hAcZXh0Jv4p/120x120"
+        "idVideo": "x9ny70y",
+        "logo": "https://s1.dmcdn.net/u/BVvRY1hAiDq49T1Pg/120x120"
+      },
+      {
+        "name": "Sigue nuestra programación en 7.1",
+        "url": "",
+        "idVideo": "x9nzqpo",
+        "logo": "https://s1.dmcdn.net/u/BVvRY1hAiDq49T1Pg/120x120"
       }
     ]
   },
@@ -142,12 +142,6 @@
       {
         "name": "Asi es mi Pueblo TV (720p)",
         "url": "https://edge.enhdtv.com/asiestv/index.m3u8",
-        "idVideo": "",
-        "logo": ""
-      },
-      {
-        "name": "ATB La Paz",
-        "url": "https://stream.atb.com.bo/live/daniel/index.m3u8",
         "idVideo": "",
         "logo": ""
       },
@@ -296,6 +290,12 @@
         "logo": ""
       },
       {
+        "name": "Palenque TV",
+        "url": "https://tv.bitstreaming.net:3234/live/palenquetvlive.m3u8",
+        "idVideo": "",
+        "logo": ""
+      },
+      {
         "name": "Plus TLT (720p)",
         "url": "http://190.181.61.93:8000/play/a007/index.m3u8",
         "idVideo": "",
@@ -310,6 +310,12 @@
       {
         "name": "PTV (720p)",
         "url": "https://tv3.bitstreaming.net/hls/ptv-bolivia.m3u8",
+        "idVideo": "",
+        "logo": ""
+      },
+      {
+        "name": "RA Television (720p)",
+        "url": "https://183.giatvcdn.com/ssh101/ssh101/ratvbol/playlist.m3u8",
         "idVideo": "",
         "logo": ""
       },
@@ -334,12 +340,6 @@
       {
         "name": "Radio Mega TV Amazonia (720p)",
         "url": "https://ares.disfrutaenlared.com:1936/megatv/megatv/playlist.m3u8",
-        "idVideo": "",
-        "logo": ""
-      },
-      {
-        "name": "Radio TV Mega (720p)",
-        "url": "https://183.giatvcdn.com/ssh101/ssh101/radiotvmega26/playlist.m3u8",
         "idVideo": "",
         "logo": ""
       },
@@ -566,26 +566,8 @@
         "logo": ""
       },
       {
-        "name": "Unitel Cochabamba (720p)",
-        "url": "https://mdstrm.com/live-stream-playlist/691f2aeb5ac95d286c49af8d.m3u8",
-        "idVideo": "",
-        "logo": ""
-      },
-      {
         "name": "Unitel La Paz (1080p)",
         "url": "http://190.181.61.93:8000/play/1910/index.m3u8",
-        "idVideo": "",
-        "logo": ""
-      },
-      {
-        "name": "Unitel La Paz (720p)",
-        "url": "https://mdstrm.com/live-stream-playlist/6928b14aaa768aad947bf65d.m3u8",
-        "idVideo": "",
-        "logo": ""
-      },
-      {
-        "name": "Unitel Santa Cruz (720p)",
-        "url": "https://mdstrm.com/live-stream-playlist/692b7e7ac84183fcf9e3462d.m3u8",
         "idVideo": "",
         "logo": ""
       },
@@ -604,12 +586,6 @@
       {
         "name": "UPEA TV (720p)",
         "url": "http://190.181.61.93:8000/play/a00h/index.m3u8",
-        "idVideo": "",
-        "logo": ""
-      },
-      {
-        "name": "UPEA TV (720p)",
-        "url": "https://tvstream.upea.bo/hls/oSs0jSWumTFIIVY97559.m3u8",
         "idVideo": "",
         "logo": ""
       },
