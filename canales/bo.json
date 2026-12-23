@@ -39,13 +39,25 @@
     ]
   },
   {
-    "name": "TV Municipal Huanuni",
+    "name": "Red Uno",
     "signals": [
       {
-        "name": "Señal Huanuni",
-        "url": "https://vs20.live.opencaster.com/nicolas_0eb1f82e/index.m3u8",
-        "idVideo": "",
-        "logo": ""
+        "name": "CBBA 6",
+        "url": "",
+        "idVideo": "xc5da5y",
+        "logo": "https://s2.dmcdn.net/u/1KNmY1hAnoEmDRKeP/120x120"
+      },
+      {
+        "name": "La Paz 3",
+        "url": "",
+        "idVideo": "xbzxr3y",
+        "logo": "https://s1.dmcdn.net/u/1KNmY1hAnoEmDRKeP/120x120"
+      },
+      {
+        "name": "SCZ 4",
+        "url": "",
+        "idVideo": "xbzwtyy",
+        "logo": "https://s1.dmcdn.net/u/1KNmY1hAnoEmDRKeP/120x120"
       }
     ]
   },
@@ -56,7 +68,7 @@
         "name": "ATB BOLIVIA",
         "url": "",
         "idVideo": "x84eirw",
-        "logo": "https://s2.dmcdn.net/u/1E8-X1hAgO_Hflryq/120x120"
+        "logo": "https://s1.dmcdn.net/u/1E8-X1hAgO_Hflryq/120x120"
       },
       {
         "name": "Atb Cochabamba",
@@ -67,48 +79,19 @@
     ]
   },
   {
-    "name": "Red Uno",
-    "signals": [
-      {
-        "name": "La Paz 3",
-        "url": "",
-        "idVideo": "xbzxr3y",
-        "logo": "https://s2.dmcdn.net/u/1KNmY1hAieyzaozY1/120x120"
-      },
-      {
-        "name": "CBBA 6",
-        "url": "",
-        "idVideo": "xc5da5y",
-        "logo": "https://s1.dmcdn.net/u/1KNmY1hAieyzaozY1/120x120"
-      },
-      {
-        "name": "SCZ 4",
-        "url": "",
-        "idVideo": "xbzwtyy",
-        "logo": "https://s1.dmcdn.net/u/1KNmY1hAieyzaozY1/120x120"
-      }
-    ]
-  },
-  {
     "name": "BoliviaTV",
     "signals": [
-      {
-        "name": "URUPABOL",
-        "url": "",
-        "idVideo": "xc4b622",
-        "logo": "https://s2.dmcdn.net/u/BVvRY1hAiDq49T1Pg/120x120"
-      },
       {
         "name": "Sigue nuestra programación en 7.2",
         "url": "",
         "idVideo": "x9ny70y",
-        "logo": "https://s1.dmcdn.net/u/BVvRY1hAiDq49T1Pg/120x120"
+        "logo": "https://s1.dmcdn.net/u/BVvRY1hAnTmcKmdIu/120x120"
       },
       {
         "name": "Sigue nuestra programación en 7.1",
         "url": "",
         "idVideo": "x9nzqpo",
-        "logo": "https://s1.dmcdn.net/u/BVvRY1hAiDq49T1Pg/120x120"
+        "logo": "https://s2.dmcdn.net/u/BVvRY1hAnTmcKmdIu/120x120"
       }
     ]
   },
@@ -142,6 +125,12 @@
       {
         "name": "Asi es mi Pueblo TV (720p)",
         "url": "https://edge.enhdtv.com/asiestv/index.m3u8",
+        "idVideo": "",
+        "logo": ""
+      },
+      {
+        "name": "ATB La Paz",
+        "url": "https://stream.atb.com.bo/live/daniel/index.m3u8",
         "idVideo": "",
         "logo": ""
       },
@@ -248,6 +237,12 @@
         "logo": ""
       },
       {
+        "name": "FAP TV (720p)",
+        "url": "https://edge.enhdtv.com/faptv/index.m3u8",
+        "idVideo": "",
+        "logo": ""
+      },
+      {
         "name": "FAP TV (480p)",
         "url": "https://nd106.republicaservers.com/hls/c7284/index.m3u8",
         "idVideo": "",
@@ -314,12 +309,6 @@
         "logo": ""
       },
       {
-        "name": "RA Television (720p)",
-        "url": "https://183.giatvcdn.com/ssh101/ssh101/ratvbol/playlist.m3u8",
-        "idVideo": "",
-        "logo": ""
-      },
-      {
         "name": "Radio Centro (720p)",
         "url": "https://streamlov.alsolnet.com/grupocentrobo/live/playlist.m3u8",
         "idVideo": "",
@@ -340,6 +329,12 @@
       {
         "name": "Radio Mega TV Amazonia (720p)",
         "url": "https://ares.disfrutaenlared.com:1936/megatv/megatv/playlist.m3u8",
+        "idVideo": "",
+        "logo": ""
+      },
+      {
+        "name": "Radio TV Mega (720p)",
+        "url": "https://183.giatvcdn.com/ssh101/ssh101/radiotvmega26/playlist.m3u8",
         "idVideo": "",
         "logo": ""
       },
@@ -430,12 +425,6 @@
       {
         "name": "SPC Canal 15 (1080p)",
         "url": "https://183.giatvcdn.com/giatv/giatv-1762252013SPC/1762252013SPC/playlist.m3u8",
-        "idVideo": "",
-        "logo": ""
-      },
-      {
-        "name": "SPC Canal 15 (720p)",
-        "url": "https://tv.centaurychile.com/magicatv/streams/22AdscM3Y6Un17Zo4747081346569358.m3u8",
         "idVideo": "",
         "logo": ""
       },
@@ -590,6 +579,12 @@
         "logo": ""
       },
       {
+        "name": "UPEA TV (720p)",
+        "url": "https://tvstream.upea.bo/hls/oSs0jSWumTFIIVY97559.m3u8",
+        "idVideo": "",
+        "logo": ""
+      },
+      {
         "name": "Vos TV (1080p)",
         "url": "https://edge.enhdtv.com/vostv/index.m3u8",
         "idVideo": "",
@@ -610,12 +605,6 @@
       {
         "name": "Zuraca TV (720p)",
         "url": "https://tv3.bitstreaming.net:3680/live/zuracatvlive.m3u8",
-        "idVideo": "",
-        "logo": ""
-      },
-      {
-        "name": "Bolivia Punto TV (1080p)",
-        "url": "https://183.giatvcdn.com/ssh101/ssh101/bolivia2027/chunks.m3u8",
         "idVideo": "",
         "logo": ""
       },
