@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "test": "node --test tests/verify-channels.test.js tests/validate-output.test.js",
+    "test": "node --test tests/verify-channels.test.js tests/validate-output.test.js tests/publicacion.test.js",
     "verify": "node scripts/verify-channels.js",
     "validate": "node scripts/validate-output.js canales/bo.json canales/py.json",
     "rollback": "node scripts/rollback.js"

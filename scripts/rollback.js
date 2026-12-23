@@ -17,6 +17,12 @@ const path = require('path');
 const CANALES_DIR = path.join(__dirname, '..', 'canales');
 const VERSIONES_DIR = path.join(CANALES_DIR, 'versions');
 
+/** Ruta de la versión; acepta el nombre con o sin `.json`. */
+function rutaVersion(version) {
+  const nombre = version.endsWith('.json') ? version : `${version}.json`;
+  return path.isAbsolute(nombre) ? nombre : path.join(VERSIONES_DIR, nombre);
+}
+
 function main() {
   const [codigo, versionArg] = process.argv.slice(2);
 
@@ -25,9 +31,7 @@ function main() {
     process.exit(1);
   }
 
-  const versionPath = path.isAbsolute(versionArg)
-    ? versionArg
-    : path.join(VERSIONES_DIR, versionArg);
+  const versionPath = rutaVersion(versionArg);
 
   if (!fs.existsSync(versionPath)) {
     console.error(`No existe la versión: ${versionPath}`);
@@ -63,4 +67,8 @@ function main() {
   console.log('  Revisá y publicá los cambios con el flujo habitual.');
 }
 
-main();
+if (require.main === module) {
+  main();
+}
+
+module.exports = { rutaVersion };

@@ -22,6 +22,7 @@ const VERIFY_TIMEOUT_MS = 4000;
 const BATCH_SIZE = 15;
 const MAX_VERSIONES_POR_PAIS = 24;
 const UMBRAL_DEGRADACION = 0.7; // No publicar si cae por debajo del 70% de la corrida anterior.
+const MAX_CAIDAS_SEGUIDAS = 3; // A la tercera caída seguida se acepta como real y se publica.
 
 const HTTP_HEADERS = {
   'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36'
@@ -80,6 +81,25 @@ function construirSenal({ name, url = '', idVideo = '', logo = '', groupName = '
 function debePreservarAnterior(anteriorTotal, actualTotal, umbral = UMBRAL_DEGRADACION) {
   if (anteriorTotal <= 0) return false;
   return actualTotal < Math.floor(anteriorTotal * umbral);
+}
+
+/** Completa los ids que faltan en un JSON con formato anterior. Descarta señales repetidas. */
+function completarIds(grupos) {
+  const vistos = new Set();
+  return grupos.map(grupo => ({
+    ...grupo,
+    signals: (grupo.signals || [])
+      .map(s => ({
+        ...s,
+        id: s.id || generarId({ url: s.url, idVideo: s.idVideo, groupName: grupo.name, signalName: s.name })
+      }))
+      .filter(s => !vistos.has(s.id) && vistos.add(s.id))
+  }));
+}
+
+/** Lee un JSON; devuelve el valor por defecto si no existe o está dañado. */
+function leerJson(ruta, porDefecto) {
+  try { return JSON.parse(fs.readFileSync(ruta, 'utf-8')); } catch { return porDefecto; }
 }
 
 /** Cuenta señales de un array de grupos. */
@@ -204,6 +224,15 @@ async function procesarPais(codigo, config, opciones = {}) {
   console.log(`======================================================\n`);
 
   const resultadoFinal = {};
+  const idsPublicados = new Set();
+
+  /** Agrega la señal una sola vez por país: el id debe ser único en toda la salida. */
+  const agregar = (grupo, senal) => {
+    if (idsPublicados.has(senal.id)) return;
+    idsPublicados.add(senal.id);
+    if (!resultadoFinal[grupo]) resultadoFinal[grupo] = [];
+    resultadoFinal[grupo].push(senal);
+  };
 
   // 1. LEER CONFIGURACIÓN Y SEPARAR FUENTES
   let canalesManualesRaw = [];
@@ -238,16 +267,12 @@ async function procesarPais(codigo, config, opciones = {}) {
 
       for (const r of resLote) {
         if (r.online) {
-          if (!resultadoFinal[r.grupo]) resultadoFinal[r.grupo] = [];
-          const yaExiste = resultadoFinal[r.grupo].some(s => normalizarUrl(s.url) === normalizarUrl(r.url));
-          if (!yaExiste) {
-            resultadoFinal[r.grupo].push(construirSenal({
-              name: r.nombre,
-              url: r.url,
-              groupName: r.grupo,
-              lastChecked: ahora
-            }));
-          }
+          agregar(r.grupo, construirSenal({
+            name: r.nombre,
+            url: r.url,
+            groupName: r.grupo,
+            lastChecked: ahora
+          }));
         }
       }
     }
@@ -264,19 +289,14 @@ async function procesarPais(codigo, config, opciones = {}) {
       const gruposOwner = mapaDailyMotion[live.owner];
       if (gruposOwner) {
         for (const { grupo } of gruposOwner) {
-          if (!resultadoFinal[grupo]) resultadoFinal[grupo] = [];
-          const id = generarId({ idVideo: live.id, groupName: grupo, signalName: live.title });
-          const yaExiste = resultadoFinal[grupo].some(s => s.id === id);
-          if (!yaExiste) {
-            resultadoFinal[grupo].push(construirSenal({
-              name: live.title,
-              url: '',
-              idVideo: live.id,
-              logo: live['owner.avatar_120_url'] || '',
-              groupName: grupo,
-              lastChecked: ahora
-            }));
-          }
+          agregar(grupo, construirSenal({
+            name: live.title,
+            url: '',
+            idVideo: live.id,
+            logo: live['owner.avatar_120_url'] || '',
+            groupName: grupo,
+            lastChecked: ahora
+          }));
         }
       }
     }
@@ -302,8 +322,7 @@ async function procesarPais(codigo, config, opciones = {}) {
 
         for (const r of resLote) {
           if (r.online) {
-            if (!resultadoFinal['Otros Canales']) resultadoFinal['Otros Canales'] = [];
-            resultadoFinal['Otros Canales'].push(construirSenal({
+            agregar('Otros Canales', construirSenal({
               name: r.name,
               url: r.url,
               groupName: 'Otros Canales',
@@ -331,14 +350,35 @@ async function procesarPais(codigo, config, opciones = {}) {
     }
   }
 
-  // 5.1 Umbral anti-degradación
-  if (!forzar && debePreservarAnterior(anteriorTotal, totalSenales)) {
-    console.warn(`\n⚠ Alerta: ${config.nombre} pasó de ${anteriorTotal} a ${totalSenales} señales ` +
-      `(< ${Math.round(UMBRAL_DEGRADACION * 100)}%). Se preserva el JSON anterior.`);
-    return { preservado: true, anteriorTotal, actualTotal: totalSenales };
+  const dir = path.dirname(config.outputPath);
+  const latestPath = path.join(dir, 'latest.json');
+  const latest = leerJson(latestPath, {});
+
+  /** El JSON que se conserva también debe pasar la validación, aunque venga del formato anterior. */
+  const conservarPrevio = () => {
+    const completo = completarIds(previo);
+    if (JSON.stringify(completo) !== JSON.stringify(previo)) {
+      fs.writeFileSync(config.outputPath, JSON.stringify(completo, null, 2));
+    }
+  };
+
+  // 5.1 Umbral anti-degradación: una caída aislada se ignora; si se repite, se acepta.
+  // Una corrida sin ninguna señal nunca se publica (caso siguiente).
+  if (!forzar && totalSenales > 0 && debePreservarAnterior(anteriorTotal, totalSenales)) {
+    const caidas = (latest[codigo]?.caidasSeguidas || 0) + 1;
+    if (caidas < MAX_CAIDAS_SEGUIDAS) {
+      console.warn(`\n⚠ Alerta: ${config.nombre} pasó de ${anteriorTotal} a ${totalSenales} señales ` +
+        `(< ${Math.round(UMBRAL_DEGRADACION * 100)}%). Se preserva el JSON anterior (caída ${caidas} de ${MAX_CAIDAS_SEGUIDAS}).`);
+      conservarPrevio();
+      latest[codigo] = { ...latest[codigo], caidasSeguidas: caidas };
+      fs.writeFileSync(latestPath, JSON.stringify(latest, null, 2));
+      return { preservado: true, anteriorTotal, actualTotal: totalSenales };
+    }
+    console.warn(`\n⚠ ${config.nombre}: ${caidas} caídas seguidas. Se acepta la baja de ${anteriorTotal} a ${totalSenales} señales.`);
   }
 
   if (totalSenales === 0 && previo && previo.length > 0) {
+    conservarPrevio();
     console.warn(`\n⚠ Alerta: No se encontraron canales online en esta ejecución para ${config.nombre}. Se preserva el archivo de producción previo (${previo.length} grupos).`);
     return { preservado: true, anteriorTotal, actualTotal: totalSenales };
   }
@@ -366,7 +406,6 @@ async function procesarPais(codigo, config, opciones = {}) {
     signals
   }));
 
-  const dir = path.dirname(config.outputPath);
   if (!fs.existsSync(dir)) fs.mkdirSync(dir, { recursive: true });
   const jsonFinal = JSON.stringify(jsonSalida, null, 2);
   fs.writeFileSync(config.outputPath, jsonFinal);
@@ -379,11 +418,6 @@ async function procesarPais(codigo, config, opciones = {}) {
   fs.writeFileSync(path.join(versionDir, versionFileName), jsonFinal);
   limpiarVersiones(versionDir, codigo);
 
-  const latestPath = path.join(dir, 'latest.json');
-  let latest = {};
-  if (fs.existsSync(latestPath)) {
-    try { latest = JSON.parse(fs.readFileSync(latestPath, 'utf-8')); } catch { latest = {}; }
-  }
   latest[codigo] = {
     version: versionFileName,
     generatedAt: ahora,
@@ -430,6 +464,7 @@ module.exports = {
   generarId,
   construirSenal,
   debePreservarAnterior,
+  completarIds,
   contarSenales,
   extraerClaves,
   parsearM3U,
