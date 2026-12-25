@@ -1,0 +1,414 @@
+[
+  {
+    "id": "otros-canales",
+    "name": "Otros Canales",
+    "order": 1,
+    "signals": [
+      {
+        "id": "s:937d0b3343dc",
+        "name": "5Dias TV",
+        "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/13.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-25T21:53:55.306Z"
+      },
+      {
+        "id": "s:302b9ea92446",
+        "name": "A24 Paraguay",
+        "url": "https://tv.mitvparaguay.com/hls?id=a24&type=hls",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-25T21:53:55.306Z"
+      },
+      {
+        "id": "s:7f4c717b6f4d",
+        "name": "ABC-TV Paraguay",
+        "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/7.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-25T21:53:55.306Z"
+      },
+      {
+        "id": "s:045d90972b44",
+        "name": "Alcance FM PLAY TV",
+        "url": "https://video.wilohosting.com:19360/alcancefmtv/alcancefmtv.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-25T21:53:55.306Z"
+      },
+      {
+        "id": "s:b05d0cb80c71",
+        "name": "Alt Media TV",
+        "url": "https://video.hostingcaaguazu.com:19360/altmedia/altmedia.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-25T21:53:55.306Z"
+      },
+      {
+        "id": "s:cf78aab43bf4",
+        "name": "America Paraguay",
+        "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/83.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-25T21:53:55.306Z"
+      },
+      {
+        "id": "s:16bde28372d1",
+        "name": "America Paraguay",
+        "url": "https://tv.mitvparaguay.com/hls?id=americatv&type=hls",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-25T21:53:55.306Z"
+      },
+      {
+        "id": "s:aa68af21aa0f",
+        "name": "CAD TV",
+        "url": "https://videoserver.tmcreativos.com:19360/dcsajkpvrh/dcsajkpvrh.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-25T21:53:55.306Z"
+      },
+      {
+        "id": "s:4e37d7e98558",
+        "name": "Canal 8 C&C Producciones",
+        "url": "https://video.hostingcaaguazu.com:19360/canal8cvs/canal8cvs.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-25T21:53:55.306Z"
+      },
+      {
+        "id": "s:7e709163c4f1",
+        "name": "Canal Pro",
+        "url": "https://www.desde-paraguay.com/pro.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-25T21:53:55.306Z"
+      },
+      {
+        "id": "s:e316fd26abf5",
+        "name": "Cosmos TV (720p)",
+        "url": "https://video.hostingcaaguazu.com:19360/cosmostv/cosmostv.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-25T21:53:55.306Z"
+      },
+      {
+        "id": "s:85a6fb9a950b",
+        "name": "Del Rey TV (1080p)",
+        "url": "https://video.hostingcaaguazu.com:19360/delreytv/delreytv.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-25T21:53:55.306Z"
+      },
+      {
+        "id": "s:b7f3e47792a0",
+        "name": "Gen",
+        "url": "https://tv.mitvparaguay.com/hls?origin=https%3A//www.gen.com.py&referer=https%3A//gentv.desdepylabs.com/External/gentv&type=hls&url=https%3A%2F%2Fcopacogen.desdeparaguay.net%2Fgentv%2Fgentv_py_baja%2Fchunklist_w2016222336.m3u8%3Fk%3D6de8e821fe4afa30bafdeab37d3d09300b830f37e1c3a1499ce23c9220df2ba8%26exp%3D1794402945",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-25T21:53:55.306Z"
+      },
+      {
+        "id": "s:c452259cf1f6",
+        "name": "Invasiva TV (720p)",
+        "url": "https://tv-omega-nine.vercel.app/hls/live.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-25T21:53:55.306Z"
+      },
+      {
+        "id": "s:66bc62966882",
+        "name": "Los Angeles TV Radio",
+        "url": "https://stmv6.voxtvhd.com.br/losangeles/losangeles/playlist.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-25T21:53:55.306Z"
+      },
+      {
+        "id": "s:f8a7d0f63f02",
+        "name": "Next HD (480p)",
+        "url": "https://live.enhdtv.com:19360/nexthd/nexthd.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-25T21:53:55.306Z"
+      },
+      {
+        "id": "s:2e0c20d1a45f",
+        "name": "Oasis TV (720p)",
+        "url": "https://video.hostingcaaguazu.com:19360/oasistv/oasistv.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-25T21:53:55.306Z"
+      },
+      {
+        "id": "s:eeb9bde46536",
+        "name": "Occidental TV",
+        "url": "https://video.wilohosting.com:19360/occidentaltv/occidentaltv.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-25T21:53:55.306Z"
+      },
+      {
+        "id": "s:a6719eb43b16",
+        "name": "Oviedo TV",
+        "url": "https://video.wilohosting.com:19360/oviedotv/oviedotv.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-25T21:53:55.306Z"
+      },
+      {
+        "id": "s:48996a0829db",
+        "name": "Paraguay TV (1080p)",
+        "url": "https://stream.paraguaytv.gov.py/memfs/bbe36fed-9b49-4d1d-adaa-4bd6d1b2e386.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-25T21:53:55.306Z"
+      },
+      {
+        "id": "s:77c9886b25f8",
+        "name": "Paravision",
+        "url": "http://45.170.130.224:8000/play/a032/index.m3u8?hls",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-25T21:53:55.306Z"
+      },
+      {
+        "id": "s:c64c47f4c89c",
+        "name": "Paravision",
+        "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/120.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-25T21:53:55.306Z"
+      },
+      {
+        "id": "s:b6c9f0be84f7",
+        "name": "Radio Colmenar 92.5 FM",
+        "url": "https://tvdatta.com:3041/live/colmenarlive.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-25T21:53:55.306Z"
+      },
+      {
+        "id": "s:fe61f3045bc1",
+        "name": "Radio Guaira TV",
+        "url": "https://tvdatta.com:3991/live/guairatvlive.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-25T21:53:55.306Z"
+      },
+      {
+        "id": "s:cf8a819c5e8f",
+        "name": "Radio San Cristobal 88.7 FM",
+        "url": "https://video.wilohosting.com:19360/sancristobalfm/sancristobalfm.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-25T21:53:55.306Z"
+      },
+      {
+        "id": "s:4166103f6d56",
+        "name": "Red Digital (1080p) [Not 24/7]",
+        "url": "https://video.hostingcaaguazu.com:19360/reddigitalsanpedro/reddigitalsanpedro.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-25T21:53:55.306Z"
+      },
+      {
+        "id": "s:d633d8f780af",
+        "name": "Red Interior TV",
+        "url": "https://video.wilohosting.com:19360/redinteriortv/redinteriortv.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-25T21:53:55.306Z"
+      },
+      {
+        "id": "s:64926bcf2993",
+        "name": "Regional TV Yaguaron (1080p)",
+        "url": "https://video.hostingcaaguazu.com:19360/regionaltv/regionaltv.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-25T21:53:55.306Z"
+      },
+      {
+        "id": "s:8e63daf11fe2",
+        "name": "Senado TV (576p)",
+        "url": "https://vid.hls.protv.ro/liveibu6/liveibu6_highw/index.m3u8?1",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-25T21:53:55.306Z"
+      },
+      {
+        "id": "s:63cf365bf813",
+        "name": "SNT (720p)",
+        "url": "https://tv.mitvparaguay.com/hls?device_id=dev-461bff6d-cacc-48ea-94b8-02271afb3525&id=snt",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-25T21:53:55.306Z"
+      },
+      {
+        "id": "s:931091ed7706",
+        "name": "SNT",
+        "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/113.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-25T21:53:55.306Z"
+      },
+      {
+        "id": "s:4099a87be469",
+        "name": "Suceso TV (720p) [Not 24/7]",
+        "url": "https://live.enhdtv.com:8081/8060/index.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-25T21:53:55.306Z"
+      },
+      {
+        "id": "s:e8dcb59ee2a1",
+        "name": "SUR TV Itapua",
+        "url": "http://45.170.130.224:8000/play/a036/index.m3u8?hls",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-25T21:53:55.306Z"
+      },
+      {
+        "id": "s:0f6aa90f52d0",
+        "name": "Telefuturo (1080p)",
+        "url": "http://158.172.217.18:8000/play/a0ns/index.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-25T21:53:55.306Z"
+      },
+      {
+        "id": "s:e22fc33c00fa",
+        "name": "Trece",
+        "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/82.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-25T21:53:55.306Z"
+      },
+      {
+        "id": "s:2e177962d9f3",
+        "name": "Trece",
+        "url": "https://tv.mitvparaguay.com/hls?id=trece&type=hls",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-25T21:53:55.306Z"
+      },
+      {
+        "id": "s:7fc6daba833c",
+        "name": "Tropicalia 93.9 FM",
+        "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/67.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-25T21:53:55.306Z"
+      },
+      {
+        "id": "s:2efcff7d207e",
+        "name": "TV Aire",
+        "url": "https://video.hostingcaaguazu.com:19360/tvairepy/tvairepy.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-25T21:53:55.306Z"
+      },
+      {
+        "id": "s:cc5ec1b9f6d2",
+        "name": "TV Camara (1080p)",
+        "url": "http://45.170.130.224:8000/play/a03x/index.m3u8?hls",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-25T21:53:55.306Z"
+      },
+      {
+        "id": "s:25b8d7812ae0",
+        "name": "TV Camara (1080p)",
+        "url": "http://158.172.217.18:8000/play/a00m/index.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-25T21:53:55.306Z"
+      },
+      {
+        "id": "s:346f2a7296d6",
+        "name": "TV Camara",
+        "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/119.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-25T21:53:55.306Z"
+      },
+      {
+        "id": "s:87fbd1e7961a",
+        "name": "TV Canindeyu (1080p)",
+        "url": "https://video.hostingcaaguazu.com:19360/tvcanindeyu/tvcanindeyu.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-25T21:53:55.306Z"
+      },
+      {
+        "id": "s:8792af8e208f",
+        "name": "Unicanal",
+        "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/72.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-25T21:53:55.306Z"
+      },
+      {
+        "id": "s:466080a63f79",
+        "name": "UniRadio TV (1080p)",
+        "url": "https://video.hostingcaaguazu.com:19360/uniradiotv/uniradiotv.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-25T21:53:55.306Z"
+      },
+      {
+        "id": "s:240474d708c3",
+        "name": "Venus Media (1080p)",
+        "url": "https://tigocloud.desdeparaguay.net/venusmedia/venusmedia/playlist.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-25T21:53:55.306Z"
+      }
+    ]
+  }
+]
