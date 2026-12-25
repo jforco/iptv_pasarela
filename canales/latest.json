@@ -1,14 +1,14 @@
 {
   "bo": {
-    "version": "bo-2026-12-25T02-04-54-957Z.json",
-    "generatedAt": "2026-12-25T02:04:54.957Z",
-    "groups": 8,
-    "signals": 116
+    "version": "bo-2026-12-25T09-48-23-215Z.json",
+    "generatedAt": "2026-12-25T09:48:23.215Z",
+    "groups": 7,
+    "signals": 102
   },
   "py": {
-    "version": "py-2026-12-25T02-05-18-175Z.json",
-    "generatedAt": "2026-12-25T02:05:18.175Z",
+    "version": "py-2026-12-25T09-48-43-533Z.json",
+    "generatedAt": "2026-12-25T09:48:43.533Z",
     "groups": 1,
-    "signals": 44
+    "signals": 43
   }
 }
