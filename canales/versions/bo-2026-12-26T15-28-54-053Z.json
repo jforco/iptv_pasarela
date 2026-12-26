@@ -1,0 +1,1048 @@
+[
+  {
+    "id": "gigavision",
+    "name": "Gigavision",
+    "order": 1,
+    "signals": [
+      {
+        "id": "s:270692b7793c",
+        "name": "Señal SCZ",
+        "url": "https://tv.bitstreaming.net:3348/live/gigavisionlive.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-26T15:28:54.053Z"
+      },
+      {
+        "id": "s:e5892f52c46a",
+        "name": "Señal LPZ",
+        "url": "https://tv2.bitstreaming.net:3576/live/gigavisionlplive.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-26T15:28:54.053Z"
+      }
+    ]
+  },
+  {
+    "id": "cadena-a",
+    "name": "Cadena A",
+    "order": 2,
+    "signals": [
+      {
+        "id": "s:3fdb30532fe3",
+        "name": "Señal en vivo",
+        "url": "https://5fe2654d6127d.streamlock.net:443/cadenaa/videocadenaa/playlist.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-26T15:28:54.053Z"
+      }
+    ]
+  },
+  {
+    "id": "rtp",
+    "name": "RTP",
+    "order": 3,
+    "signals": [
+      {
+        "id": "s:c27eb931c3b3",
+        "name": "Señal en vivo",
+        "url": "https://rtp.noxun.net/hls720/stream3.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-26T15:28:54.053Z"
+      }
+    ]
+  },
+  {
+    "id": "tv-municipal-huanuni",
+    "name": "TV Municipal Huanuni",
+    "order": 4,
+    "signals": [
+      {
+        "id": "s:83c1df10110a",
+        "name": "Señal Huanuni",
+        "url": "https://vs20.live.opencaster.com/nicolas_0eb1f82e/index.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-26T15:28:54.053Z"
+      }
+    ]
+  },
+  {
+    "id": "red-uno",
+    "name": "Red Uno",
+    "order": 5,
+    "signals": [
+      {
+        "id": "dm:xbzwtyy",
+        "name": "SCZ 4",
+        "url": "",
+        "idVideo": "xbzwtyy",
+        "logo": "https://s2.dmcdn.net/u/1KNmY1hBt-Xg4Z-to/120x120",
+        "status": "online",
+        "lastChecked": "2026-12-26T15:28:54.053Z"
+      }
+    ]
+  },
+  {
+    "id": "boliviatv",
+    "name": "BoliviaTV",
+    "order": 6,
+    "signals": [
+      {
+        "id": "dm:x9ny70y",
+        "name": "Sigue nuestra programación en 7.2",
+        "url": "",
+        "idVideo": "x9ny70y",
+        "logo": "https://s2.dmcdn.net/u/BVvRY1hByWORvBlSj/120x120",
+        "status": "online",
+        "lastChecked": "2026-12-26T15:28:54.053Z"
+      },
+      {
+        "id": "dm:x9nzqpo",
+        "name": "Sigue nuestra programación en 7.1",
+        "url": "",
+        "idVideo": "x9nzqpo",
+        "logo": "https://s1.dmcdn.net/u/BVvRY1hByWORvBlSj/120x120",
+        "status": "online",
+        "lastChecked": "2026-12-26T15:28:54.053Z"
+      }
+    ]
+  },
+  {
+    "id": "atb-bolivia",
+    "name": "ATB Bolivia",
+    "order": 7,
+    "signals": [
+      {
+        "id": "dm:x84eirw",
+        "name": "ATB BOLIVIA",
+        "url": "",
+        "idVideo": "x84eirw",
+        "logo": "https://s2.dmcdn.net/u/1E8-X1hBJamjX2dni/120x120",
+        "status": "online",
+        "lastChecked": "2026-12-26T15:28:54.053Z"
+      },
+      {
+        "id": "dm:x89sfvo",
+        "name": "Atb Cochabamba",
+        "url": "",
+        "idVideo": "x89sfvo",
+        "logo": "https://s1.dmcdn.net/u/1E8-X1hBJamjX2dni/120x120",
+        "status": "online",
+        "lastChecked": "2026-12-26T15:28:54.053Z"
+      }
+    ]
+  },
+  {
+    "id": "otros-canales",
+    "name": "Otros Canales",
+    "order": 8,
+    "signals": [
+      {
+        "id": "s:534e632adefd",
+        "name": "Abya Yala TV (720p)",
+        "url": "http://190.181.61.93:8000/play/a00m/index.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-26T15:28:54.053Z"
+      },
+      {
+        "id": "s:a2405bc27d6e",
+        "name": "Amitel TV (720p)",
+        "url": "https://stv2.boliviaplay.com.bo/hls/stream.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-26T15:28:54.053Z"
+      },
+      {
+        "id": "s:f87ac43664bd",
+        "name": "As Contenidos (720p)",
+        "url": "https://master.tucableip.com/ascontenido/index.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-26T15:28:54.053Z"
+      },
+      {
+        "id": "s:1e7c02f597c6",
+        "name": "Asi es mi Pueblo TV (720p)",
+        "url": "http://190.181.61.93:8000/play/a00g/index.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-26T15:28:54.053Z"
+      },
+      {
+        "id": "s:4aa533fcc7e0",
+        "name": "Asi es mi Pueblo TV (720p)",
+        "url": "https://edge.enhdtv.com/asiestv/index.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-26T15:28:54.053Z"
+      },
+      {
+        "id": "s:1125cf5fa812",
+        "name": "ATB (1080p)",
+        "url": "http://186.33.57.100:8000/play/a2sm/index.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-26T15:28:54.053Z"
+      },
+      {
+        "id": "s:b4190271051d",
+        "name": "ATB La Paz",
+        "url": "https://stream.atb.com.bo/live/daniel/index.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-26T15:28:54.053Z"
+      },
+      {
+        "id": "s:75f3a7a69400",
+        "name": "Audiokiss (1080p)",
+        "url": "https://master.tucableip.com/audiokisstv/index.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-26T15:28:54.053Z"
+      },
+      {
+        "id": "s:0375f1a86d88",
+        "name": "AYNI TV (1080p)",
+        "url": "https://edge.enhdtv.com/aynitv/index.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-26T15:28:54.053Z"
+      },
+      {
+        "id": "s:7229eb3c70f2",
+        "name": "Bolivia TV (1080p)",
+        "url": "http://190.181.61.93:8000/play/a001/index.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-26T15:28:54.053Z"
+      },
+      {
+        "id": "s:7b3f9ef7af26",
+        "name": "Bolivision (1080p)",
+        "url": "http://190.181.61.93:8000/play/a00j/index.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-26T15:28:54.053Z"
+      },
+      {
+        "id": "s:f781966b3392",
+        "name": "Cadena A (576p)",
+        "url": "http://190.181.61.93:8000/play/a00k/index.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-26T15:28:54.053Z"
+      },
+      {
+        "id": "s:2d2eb2c13512",
+        "name": "Canal Guia ABE (1080p)",
+        "url": "http://190.181.61.93:8000/play/a00q/index.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-26T15:28:54.053Z"
+      },
+      {
+        "id": "s:0eb1cce8f53e",
+        "name": "CEACOM TV (1080p) [Not 24/7]",
+        "url": "https://eu1.servers10.com:8081/ceacom/index.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-26T15:28:54.053Z"
+      },
+      {
+        "id": "s:8661e1211ccf",
+        "name": "Cinerama Television (720p)",
+        "url": "https://tv.cineramatvbo.com/hls/stream.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-26T15:28:54.053Z"
+      },
+      {
+        "id": "s:81763885ffa7",
+        "name": "Conectatel TV (720p)",
+        "url": "https://edge.enhdtv.com/conectatel/index.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-26T15:28:54.053Z"
+      },
+      {
+        "id": "s:49b88679036e",
+        "name": "Coral TV (720p)",
+        "url": "https://tv.mediacp.eu:8081/coraltv/index.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-26T15:28:54.053Z"
+      },
+      {
+        "id": "s:d30c02f900c1",
+        "name": "CTV (1080p)",
+        "url": "http://190.181.61.93:8000/play/a005/index.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-26T15:28:54.053Z"
+      },
+      {
+        "id": "s:4d98145c3ea7",
+        "name": "CTV (720p)",
+        "url": "https://streaming.ctvbolivia.com/app/ctv/ts:master.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-26T15:28:54.053Z"
+      },
+      {
+        "id": "s:9fa69be18b1f",
+        "name": "CVC (1080p)",
+        "url": "http://190.181.61.93:8000/play/a00p/index.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-26T15:28:54.053Z"
+      },
+      {
+        "id": "s:5497b2bf642c",
+        "name": "Delta TV",
+        "url": "https://st.deltaboliviainstitucion.org:3778/hybrid/play.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-26T15:28:54.053Z"
+      },
+      {
+        "id": "s:2d87954f6363",
+        "name": "Dmoda Channel (1080p)",
+        "url": "https://master.tucableip.com/dmoda/index.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-26T15:28:54.053Z"
+      },
+      {
+        "id": "s:aa78301cfa08",
+        "name": "DT Play (720p)",
+        "url": "https://stmv1.deportetotal.com.bo/demo/demo/playlist.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-26T15:28:54.053Z"
+      },
+      {
+        "id": "s:d5dbf2891371",
+        "name": "EL DEBER (1080p)",
+        "url": "https://master.tucableip.com/eldebertv/index.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-26T15:28:54.053Z"
+      },
+      {
+        "id": "s:1703604582cf",
+        "name": "En Vivo TV (1080p)",
+        "url": "http://190.181.61.93:8000/play/1520/index.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-26T15:28:54.053Z"
+      },
+      {
+        "id": "s:1c422cede8f1",
+        "name": "F10 HD (1080p) [Geo-blocked]",
+        "url": "https://tv2.bitstreaming.net:3235/multi_live/play.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-26T15:28:54.053Z"
+      },
+      {
+        "id": "s:736b0a2d7fff",
+        "name": "FAP TV (720p)",
+        "url": "https://edge.enhdtv.com/faptv/index.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-26T15:28:54.053Z"
+      },
+      {
+        "id": "s:07174894bf93",
+        "name": "FAP TV (480p)",
+        "url": "https://nd106.republicaservers.com/hls/c7284/index.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-26T15:28:54.053Z"
+      },
+      {
+        "id": "s:3c8e1f66611d",
+        "name": "FTV (720p)",
+        "url": "https://master.tucableip.com/ftvhd/index.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-26T15:28:54.053Z"
+      },
+      {
+        "id": "s:b8b81d0d45cc",
+        "name": "Gigavision (720p)",
+        "url": "https://tv2.bitstreaming.net:3576/multi_live/play.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-26T15:28:54.053Z"
+      },
+      {
+        "id": "s:f589f4635aa9",
+        "name": "Gigavision La Paz (1080p)",
+        "url": "http://190.181.61.93:8000/play/a00i/index.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-26T15:28:54.053Z"
+      },
+      {
+        "id": "s:d706bae67c9c",
+        "name": "GoGoPlayTV (1080p)",
+        "url": "https://183.giatvcdn.com/giatv/giatv-NEOGOGOPLAY/NEOGOGOPLAY/playlist.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-26T15:28:54.053Z"
+      },
+      {
+        "id": "s:6e44252ae04e",
+        "name": "GoGoPlayTV (720p)",
+        "url": "http://190.181.61.93:8000/play/a00d/index.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-26T15:28:54.053Z"
+      },
+      {
+        "id": "s:098acde1fdfd",
+        "name": "Imperial TV (720p)",
+        "url": "https://tv.centaurychile.com/imperial/streams/EnCyCiwNLsqEQ2kv2852222720686498.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-26T15:28:54.053Z"
+      },
+      {
+        "id": "s:5b4761ce68ed",
+        "name": "Interactivo Television (720p)",
+        "url": "https://mist89.homestreamiptv.com/hls/interactivotv2/index.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-26T15:28:54.053Z"
+      },
+      {
+        "id": "s:7f7469e6109a",
+        "name": "Interactivo Television (720p)",
+        "url": "https://mist89.homestreamiptv.com/hls/interactivotv/index.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-26T15:28:54.053Z"
+      },
+      {
+        "id": "s:0ce1587fdf02",
+        "name": "La Exitosa TV Riberalta (720p)",
+        "url": "https://ares.disfrutaenlared.com:1936/exitosa/exitosa/playlist.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-26T15:28:54.053Z"
+      },
+      {
+        "id": "s:5c197d7cea4a",
+        "name": "MegaTV Yacuiba (720p)",
+        "url": "https://edge.enhdtv.com/8220/index.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-26T15:28:54.053Z"
+      },
+      {
+        "id": "s:afde1af0cc20",
+        "name": "Palenque TV (576p)",
+        "url": "http://190.181.61.93:8000/play/a009/index.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-26T15:28:54.053Z"
+      },
+      {
+        "id": "s:454b932b5651",
+        "name": "Palenque TV",
+        "url": "https://tv.bitstreaming.net:3234/live/palenquetvlive.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-26T15:28:54.053Z"
+      },
+      {
+        "id": "s:dedae1178513",
+        "name": "PAT (576p)",
+        "url": "http://186.33.57.100:8000/play/a1vm/index.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-26T15:28:54.053Z"
+      },
+      {
+        "id": "s:0943ab5e1251",
+        "name": "Plus TLT (720p)",
+        "url": "http://190.181.61.93:8000/play/a007/index.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-26T15:28:54.053Z"
+      },
+      {
+        "id": "s:25fbbf7c586a",
+        "name": "Poder de Dios TV (1080p)",
+        "url": "http://186.33.57.100:8000/play/a2h1/index.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-26T15:28:54.053Z"
+      },
+      {
+        "id": "s:74b68920a468",
+        "name": "Poder de Dios TV (720p)",
+        "url": "https://s3.tvdatta.com:3846/live/poderdedioslive.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-26T15:28:54.053Z"
+      },
+      {
+        "id": "s:48f1c899a32a",
+        "name": "PTV (720p)",
+        "url": "https://tv3.bitstreaming.net/hls/ptv-bolivia.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-26T15:28:54.053Z"
+      },
+      {
+        "id": "s:d56e5a02fcb3",
+        "name": "Radio Centro (720p)",
+        "url": "https://streamlov.alsolnet.com/grupocentrobo/live/playlist.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-26T15:28:54.053Z"
+      },
+      {
+        "id": "s:ed3fadbb7a6f",
+        "name": "Radio Kollasuyo (720p)",
+        "url": "https://azura2.bitstreaming.net/hls/kollasuyo3/live.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-26T15:28:54.053Z"
+      },
+      {
+        "id": "s:4dc0ddeb1ffd",
+        "name": "Radio Mega TV Amazonia (720p)",
+        "url": "https://ares.disfrutaenlared.com:1936/megatv/megatv/playlist.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-26T15:28:54.053Z"
+      },
+      {
+        "id": "s:c48050ac6fde",
+        "name": "Radio TV Mega (720p)",
+        "url": "https://183.giatvcdn.com/ssh101/ssh101/radiotvmega26/playlist.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-26T15:28:54.053Z"
+      },
+      {
+        "id": "s:ec1d32c440f2",
+        "name": "Radio Universitaria San Andres (720p)",
+        "url": "https://edge.enhdtv.com/8054/index.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-26T15:28:54.053Z"
+      },
+      {
+        "id": "s:680de3056dbb",
+        "name": "Red ADvenir TV (360p) [Not 24/7]",
+        "url": "http://streamer1.streamhost.org:1935/salive/GMIredadvenirm/playlist.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-26T15:28:54.053Z"
+      },
+      {
+        "id": "s:488d71808228",
+        "name": "Red CCTV (480p)",
+        "url": "https://ares.disfrutaenlared.com:1936/redcctv/redcctv/playlist.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-26T15:28:54.053Z"
+      },
+      {
+        "id": "s:a6ac41f1a1a6",
+        "name": "Red TV Shop (720p)",
+        "url": "https://master.tucableip.com/redtvshop/index.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-26T15:28:54.053Z"
+      },
+      {
+        "id": "s:6cc1851d3484",
+        "name": "Red Uno (1080p)",
+        "url": "http://186.33.57.100:8000/play/a2h3/index.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-26T15:28:54.053Z"
+      },
+      {
+        "id": "s:bdfacabf9ad9",
+        "name": "Red Uno (1080p)",
+        "url": "http://190.181.61.93:8000/play/a002/index.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-26T15:28:54.053Z"
+      },
+      {
+        "id": "s:f1d038b7b0f7",
+        "name": "Red Uno (720p)",
+        "url": "https://tv.centaurychile.com/interactiva/streams/KIgB6QvZ0L8XaSLd3211668845221245.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-26T15:28:54.053Z"
+      },
+      {
+        "id": "s:fff4882bb28a",
+        "name": "Red Uno La Paz (1080p)",
+        "url": "http://190.181.61.93:8000/play/a003/index.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-26T15:28:54.053Z"
+      },
+      {
+        "id": "s:cc847f7fa5e4",
+        "name": "RedADvenir TV (1080p)",
+        "url": "http://186.33.57.100:8000/play/a2q0/index.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-26T15:28:54.053Z"
+      },
+      {
+        "id": "s:5d2ca71afeb0",
+        "name": "RTP (1080p)",
+        "url": "http://186.33.57.100:8000/play/a2sn/index.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-26T15:28:54.053Z"
+      },
+      {
+        "id": "s:c2c588e68e93",
+        "name": "RTP (1080p)",
+        "url": "http://190.181.61.93:8000/play/a00n/index.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-26T15:28:54.053Z"
+      },
+      {
+        "id": "s:1126b1fa6e70",
+        "name": "RTP (480p)",
+        "url": "https://rtp.noxun.net/hls480/stream2.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-26T15:28:54.053Z"
+      },
+      {
+        "id": "s:6e999bed4442",
+        "name": "RTP",
+        "url": "https://rtp.noxun.net/hls/stream.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-26T15:28:54.053Z"
+      },
+      {
+        "id": "s:4fa518858a50",
+        "name": "SABCO Vision (720p)",
+        "url": "https://59d39900ebfb8.streamlock.net/rytqrolive/rytqrolive/playlist.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-26T15:28:54.053Z"
+      },
+      {
+        "id": "s:f0c96b7a1ce1",
+        "name": "Siglo XXI TV (720p)",
+        "url": "https://edge.enhdtv.com/sigloxxi/index.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-26T15:28:54.053Z"
+      },
+      {
+        "id": "s:fb60cee49ded",
+        "name": "Siglo XXI TV (576p)",
+        "url": "http://190.181.61.93:8000/play/a00b/index.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-26T15:28:54.053Z"
+      },
+      {
+        "id": "s:f59d464e9363",
+        "name": "SPC Canal 15 (1080p)",
+        "url": "https://183.giatvcdn.com/giatv/giatv-1762252013SPC/1762252013SPC/playlist.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-26T15:28:54.053Z"
+      },
+      {
+        "id": "s:91dbd9f86f88",
+        "name": "SPC Canal 15 (720p)",
+        "url": "https://tv.centaurychile.com/magicatv/streams/22AdscM3Y6Un17Zo4747081346569358.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-26T15:28:54.053Z"
+      },
+      {
+        "id": "s:952f9d53b889",
+        "name": "Sucremanta TV (1080p)",
+        "url": "https://183.giatvcdn.com/ssh101/ssh101/ok2026/playlist.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-26T15:28:54.053Z"
+      },
+      {
+        "id": "s:b4f00bdb515f",
+        "name": "TDT Multimedia (720p)",
+        "url": "https://video01.brascast.com/juan6318/juan6318/playlist.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-26T15:28:54.053Z"
+      },
+      {
+        "id": "s:43e31631be39",
+        "name": "TELE 6 (1080p)",
+        "url": "https://183.giatvcdn.com/ssh101/ssh101/tele6/playlist.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-26T15:28:54.053Z"
+      },
+      {
+        "id": "s:5127f2d5a56c",
+        "name": "Tigo Sports (1080p)",
+        "url": "http://186.33.57.100:8000/play/a1az/index.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-26T15:28:54.053Z"
+      },
+      {
+        "id": "s:5331b1e293c8",
+        "name": "Tigo Sports (1080p)",
+        "url": "http://186.33.57.100:8000/play/a1vl/index.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-26T15:28:54.053Z"
+      },
+      {
+        "id": "s:f6e14c37658b",
+        "name": "Tigo Sports (1080p)",
+        "url": "http://186.33.57.100:8000/play/a2dt/index.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-26T15:28:54.053Z"
+      },
+      {
+        "id": "s:5bbcdd85b92f",
+        "name": "Tigo Sports (1080p)",
+        "url": "http://186.33.57.100:8000/play/a27r/index.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-26T15:28:54.053Z"
+      },
+      {
+        "id": "s:94ca865cc479",
+        "name": "Tigo Sports (720p) [Geo-blocked]",
+        "url": "https://dipdxjic51jcl.cloudfront.net/out/v1/81f769d780694be488d85811331c8a4f/index.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-26T15:28:54.053Z"
+      },
+      {
+        "id": "s:cf5ca62c6f2c",
+        "name": "Tv Carigso (720p)",
+        "url": "https://183.giatvcdn.com/ssh101/ssh101/carigsotv2026/playlist.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-26T15:28:54.053Z"
+      },
+      {
+        "id": "s:0eb14015ee2f",
+        "name": "TV Latina (1080p)",
+        "url": "https://castv10.plugstreaming.com:19360/redtv/redtv.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-26T15:28:54.053Z"
+      },
+      {
+        "id": "s:90dcd6ffef5d",
+        "name": "TV Latina (1080p)",
+        "url": "https://master.tucableip.com/tvlatina/index.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-26T15:28:54.053Z"
+      },
+      {
+        "id": "s:74a803d657d2",
+        "name": "TV Show Oruro (720p)",
+        "url": "http://tv.istbolivia.com:1935/tvshow/tvshow/playlist.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-26T15:28:54.053Z"
+      },
+      {
+        "id": "s:624a9da63181",
+        "name": "TV Universitaria (720p)",
+        "url": "http://190.181.61.93:8000/play/a006/index.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-26T15:28:54.053Z"
+      },
+      {
+        "id": "s:238cca469c90",
+        "name": "TVU Sucre (720p)",
+        "url": "http://190.181.61.93:8000/play/a008/index.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-26T15:28:54.053Z"
+      },
+      {
+        "id": "s:273eb665f6ae",
+        "name": "TVU Sucre (720p)",
+        "url": "https://edge.enhdtv.com/8214/index.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-26T15:28:54.053Z"
+      },
+      {
+        "id": "s:0b3def1aae77",
+        "name": "UMSA TVU Internacional (720p)",
+        "url": "https://edge.enhdtv.com/8026/index.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-26T15:28:54.053Z"
+      },
+      {
+        "id": "s:4cb3a317a74d",
+        "name": "UMSA TVU Internacional (720p)",
+        "url": "https://live.enhdtv.com:8081/8026/tracks-v1a1/mono.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-26T15:28:54.053Z"
+      },
+      {
+        "id": "s:e730a4fda4b9",
+        "name": "UMSA TVU LP (720p)",
+        "url": "https://edge.enhdtv.com/8190/index.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-26T15:28:54.053Z"
+      },
+      {
+        "id": "s:0a82cfadf7f6",
+        "name": "UMSA TVU LP (720p)",
+        "url": "https://live.enhdtv.com:8081/8190/tracks-v1a1/mono.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-26T15:28:54.053Z"
+      },
+      {
+        "id": "s:baac7ad81a79",
+        "name": "Unifranz (720p)",
+        "url": "https://edge.enhdtv.com/8192/index.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-26T15:28:54.053Z"
+      },
+      {
+        "id": "s:4af6889d0a33",
+        "name": "Unifranz (720p)",
+        "url": "https://live.enhdtv.com:8081/8192/index.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-26T15:28:54.053Z"
+      },
+      {
+        "id": "s:4db77f56dcd2",
+        "name": "Unitel (1080p)",
+        "url": "http://190.181.61.93:8000/play/1909/index.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-26T15:28:54.053Z"
+      },
+      {
+        "id": "s:3e063a71b981",
+        "name": "Unitel Cochabamba (1080p)",
+        "url": "http://190.181.61.93:8000/play/1913/index.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-26T15:28:54.053Z"
+      },
+      {
+        "id": "s:714ba62544d5",
+        "name": "Unitel La Paz (1080p)",
+        "url": "http://190.181.61.93:8000/play/1910/index.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-26T15:28:54.053Z"
+      },
+      {
+        "id": "s:a1dd6bf115ca",
+        "name": "Unitel La Paz (720p)",
+        "url": "https://mdstrm.com/live-stream-playlist/6928b14aaa768aad947bf65d.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-26T15:28:54.053Z"
+      },
+      {
+        "id": "s:c3341b53f928",
+        "name": "Unitel Tarija (1080p)",
+        "url": "https://edge.enhdtv.com/global/index.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-26T15:28:54.053Z"
+      },
+      {
+        "id": "s:24ee2cccff76",
+        "name": "Univalle Televisión (1080p)",
+        "url": "https://master.tucableip.com/univalletv/playlist.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-26T15:28:54.053Z"
+      },
+      {
+        "id": "s:764cf7a3d9ad",
+        "name": "UniversidadMayordeSanAndres (1080p) [Not 24/7]",
+        "url": "https://live.enhdtv.com:8081/8190/index.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-26T15:28:54.053Z"
+      },
+      {
+        "id": "s:1b7653ba84b6",
+        "name": "UPEA TV (720p)",
+        "url": "http://190.181.61.93:8000/play/a00h/index.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-26T15:28:54.053Z"
+      },
+      {
+        "id": "s:c3e922fe9ae8",
+        "name": "Vos TV (1080p)",
+        "url": "https://edge.enhdtv.com/vostv/index.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-26T15:28:54.053Z"
+      },
+      {
+        "id": "s:d0a109155d63",
+        "name": "Vos TV (720p)",
+        "url": "http://190.181.61.93:8000/play/a00a/index.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-26T15:28:54.053Z"
+      },
+      {
+        "id": "s:7f0dbb57af1c",
+        "name": "VTV Canal 17 (720p)",
+        "url": "http://190.181.61.93:8000/play/a00f/index.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-26T15:28:54.053Z"
+      },
+      {
+        "id": "s:0da12f33bd4f",
+        "name": "Zuraca TV (720p)",
+        "url": "https://tv3.bitstreaming.net:3680/live/zuracatvlive.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-26T15:28:54.053Z"
+      }
+    ]
+  }
+]
