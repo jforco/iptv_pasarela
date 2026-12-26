@@ -1,9 +1,9 @@
 {
   "bo": {
-    "version": "bo-2026-12-26T01-59-16-051Z.json",
-    "generatedAt": "2026-12-26T01:59:16.051Z",
-    "groups": 8,
-    "signals": 111
+    "version": "bo-2026-12-26T08-26-32-606Z.json",
+    "generatedAt": "2026-12-26T08:26:32.606Z",
+    "groups": 6,
+    "signals": 96
   },
   "py": {
     "version": "py-2026-12-26T01-59-37-972Z.json",

@@ -11,7 +11,7 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-26T01:59:16.051Z"
+        "lastChecked": "2026-12-26T08:26:32.606Z"
       },
       {
         "id": "s:e5892f52c46a",
@@ -20,30 +20,14 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-26T01:59:16.051Z"
-      }
-    ]
-  },
-  {
-    "id": "cadena-a",
-    "name": "Cadena A",
-    "order": 2,
-    "signals": [
-      {
-        "id": "s:3fdb30532fe3",
-        "name": "Señal en vivo",
-        "url": "https://5fe2654d6127d.streamlock.net:443/cadenaa/videocadenaa/playlist.m3u8",
-        "idVideo": "",
-        "logo": "",
-        "status": "online",
-        "lastChecked": "2026-12-26T01:59:16.051Z"
+        "lastChecked": "2026-12-26T08:26:32.606Z"
       }
     ]
   },
   {
     "id": "rtp",
     "name": "RTP",
-    "order": 3,
+    "order": 2,
     "signals": [
       {
         "id": "s:c27eb931c3b3",
@@ -52,14 +36,14 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-26T01:59:16.051Z"
+        "lastChecked": "2026-12-26T08:26:32.606Z"
       }
     ]
   },
   {
     "id": "tv-municipal-huanuni",
     "name": "TV Municipal Huanuni",
-    "order": 4,
+    "order": 3,
     "signals": [
       {
         "id": "s:83c1df10110a",
@@ -68,48 +52,14 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-26T01:59:16.051Z"
-      }
-    ]
-  },
-  {
-    "id": "red-uno",
-    "name": "Red Uno",
-    "order": 5,
-    "signals": [
-      {
-        "id": "dm:xc5da5y",
-        "name": "CBBA 6",
-        "url": "",
-        "idVideo": "xc5da5y",
-        "logo": "https://s2.dmcdn.net/u/1KNmY1hBnxX4riaxN/120x120",
-        "status": "online",
-        "lastChecked": "2026-12-26T01:59:16.051Z"
-      },
-      {
-        "id": "dm:xbzxr3y",
-        "name": "La Paz 3",
-        "url": "",
-        "idVideo": "xbzxr3y",
-        "logo": "https://s2.dmcdn.net/u/1KNmY1hBnxX4riaxN/120x120",
-        "status": "online",
-        "lastChecked": "2026-12-26T01:59:16.051Z"
-      },
-      {
-        "id": "dm:xbzwtyy",
-        "name": "SCZ 4",
-        "url": "",
-        "idVideo": "xbzwtyy",
-        "logo": "https://s1.dmcdn.net/u/1KNmY1hBnxX4riaxN/120x120",
-        "status": "online",
-        "lastChecked": "2026-12-26T01:59:16.051Z"
+        "lastChecked": "2026-12-26T08:26:32.606Z"
       }
     ]
   },
   {
     "id": "atb-bolivia",
     "name": "ATB Bolivia",
-    "order": 6,
+    "order": 4,
     "signals": [
       {
         "id": "dm:x84eirw",
@@ -118,48 +68,48 @@
         "idVideo": "x84eirw",
         "logo": "https://s1.dmcdn.net/u/1E8-X1hBJamjX2dni/120x120",
         "status": "online",
-        "lastChecked": "2026-12-26T01:59:16.051Z"
+        "lastChecked": "2026-12-26T08:26:32.606Z"
       },
       {
         "id": "dm:x89sfvo",
         "name": "Atb Cochabamba",
         "url": "",
         "idVideo": "x89sfvo",
-        "logo": "https://s2.dmcdn.net/u/1E8-X1hBJamjX2dni/120x120",
+        "logo": "https://s1.dmcdn.net/u/1E8-X1hBJamjX2dni/120x120",
         "status": "online",
-        "lastChecked": "2026-12-26T01:59:16.051Z"
+        "lastChecked": "2026-12-26T08:26:32.606Z"
       }
     ]
   },
   {
     "id": "boliviatv",
     "name": "BoliviaTV",
-    "order": 7,
+    "order": 5,
     "signals": [
       {
         "id": "dm:x9ny70y",
         "name": "Sigue nuestra programación en 7.2",
         "url": "",
         "idVideo": "x9ny70y",
-        "logo": "https://s2.dmcdn.net/u/BVvRY1hBnzKWqq07c/120x120",
+        "logo": "https://s1.dmcdn.net/u/BVvRY1hBpFw45rB24/120x120",
         "status": "online",
-        "lastChecked": "2026-12-26T01:59:16.051Z"
+        "lastChecked": "2026-12-26T08:26:32.606Z"
       },
       {
         "id": "dm:x9nzqpo",
         "name": "Sigue nuestra programación en 7.1",
         "url": "",
         "idVideo": "x9nzqpo",
-        "logo": "https://s1.dmcdn.net/u/BVvRY1hBnzKWqq07c/120x120",
+        "logo": "https://s2.dmcdn.net/u/BVvRY1hBpFw45rB24/120x120",
         "status": "online",
-        "lastChecked": "2026-12-26T01:59:16.051Z"
+        "lastChecked": "2026-12-26T08:26:32.606Z"
       }
     ]
   },
   {
     "id": "otros-canales",
     "name": "Otros Canales",
-    "order": 8,
+    "order": 6,
     "signals": [
       {
         "id": "s:534e632adefd",
@@ -168,7 +118,7 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-26T01:59:16.051Z"
+        "lastChecked": "2026-12-26T08:26:32.606Z"
       },
       {
         "id": "s:a2405bc27d6e",
@@ -177,7 +127,7 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-26T01:59:16.051Z"
+        "lastChecked": "2026-12-26T08:26:32.606Z"
       },
       {
         "id": "s:f87ac43664bd",
@@ -186,7 +136,7 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-26T01:59:16.051Z"
+        "lastChecked": "2026-12-26T08:26:32.606Z"
       },
       {
         "id": "s:1e7c02f597c6",
@@ -195,7 +145,7 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-26T01:59:16.051Z"
+        "lastChecked": "2026-12-26T08:26:32.606Z"
       },
       {
         "id": "s:4aa533fcc7e0",
@@ -204,7 +154,7 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-26T01:59:16.051Z"
+        "lastChecked": "2026-12-26T08:26:32.606Z"
       },
       {
         "id": "s:1125cf5fa812",
@@ -213,7 +163,7 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-26T01:59:16.051Z"
+        "lastChecked": "2026-12-26T08:26:32.606Z"
       },
       {
         "id": "s:b4190271051d",
@@ -222,7 +172,7 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-26T01:59:16.051Z"
+        "lastChecked": "2026-12-26T08:26:32.606Z"
       },
       {
         "id": "s:75f3a7a69400",
@@ -231,7 +181,7 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-26T01:59:16.051Z"
+        "lastChecked": "2026-12-26T08:26:32.606Z"
       },
       {
         "id": "s:0375f1a86d88",
@@ -240,7 +190,7 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-26T01:59:16.051Z"
+        "lastChecked": "2026-12-26T08:26:32.606Z"
       },
       {
         "id": "s:7229eb3c70f2",
@@ -249,7 +199,7 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-26T01:59:16.051Z"
+        "lastChecked": "2026-12-26T08:26:32.606Z"
       },
       {
         "id": "s:7b3f9ef7af26",
@@ -258,16 +208,7 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-26T01:59:16.051Z"
-      },
-      {
-        "id": "s:f781966b3392",
-        "name": "Cadena A (576p)",
-        "url": "http://190.181.61.93:8000/play/a00k/index.m3u8",
-        "idVideo": "",
-        "logo": "",
-        "status": "online",
-        "lastChecked": "2026-12-26T01:59:16.051Z"
+        "lastChecked": "2026-12-26T08:26:32.606Z"
       },
       {
         "id": "s:2d2eb2c13512",
@@ -276,16 +217,7 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-26T01:59:16.051Z"
-      },
-      {
-        "id": "s:0eb1cce8f53e",
-        "name": "CEACOM TV (1080p) [Not 24/7]",
-        "url": "https://eu1.servers10.com:8081/ceacom/index.m3u8",
-        "idVideo": "",
-        "logo": "",
-        "status": "online",
-        "lastChecked": "2026-12-26T01:59:16.051Z"
+        "lastChecked": "2026-12-26T08:26:32.606Z"
       },
       {
         "id": "s:8661e1211ccf",
@@ -294,7 +226,7 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-26T01:59:16.051Z"
+        "lastChecked": "2026-12-26T08:26:32.606Z"
       },
       {
         "id": "s:81763885ffa7",
@@ -303,7 +235,7 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-26T01:59:16.051Z"
+        "lastChecked": "2026-12-26T08:26:32.606Z"
       },
       {
         "id": "s:49b88679036e",
@@ -312,7 +244,7 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-26T01:59:16.051Z"
+        "lastChecked": "2026-12-26T08:26:32.606Z"
       },
       {
         "id": "s:d30c02f900c1",
@@ -321,7 +253,7 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-26T01:59:16.051Z"
+        "lastChecked": "2026-12-26T08:26:32.606Z"
       },
       {
         "id": "s:4d98145c3ea7",
@@ -330,7 +262,7 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-26T01:59:16.051Z"
+        "lastChecked": "2026-12-26T08:26:32.606Z"
       },
       {
         "id": "s:9fa69be18b1f",
@@ -339,7 +271,7 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-26T01:59:16.051Z"
+        "lastChecked": "2026-12-26T08:26:32.606Z"
       },
       {
         "id": "s:5497b2bf642c",
@@ -348,7 +280,7 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-26T01:59:16.051Z"
+        "lastChecked": "2026-12-26T08:26:32.606Z"
       },
       {
         "id": "s:2d87954f6363",
@@ -357,7 +289,7 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-26T01:59:16.051Z"
+        "lastChecked": "2026-12-26T08:26:32.606Z"
       },
       {
         "id": "s:aa78301cfa08",
@@ -366,7 +298,7 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-26T01:59:16.051Z"
+        "lastChecked": "2026-12-26T08:26:32.606Z"
       },
       {
         "id": "s:d5dbf2891371",
@@ -375,7 +307,7 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-26T01:59:16.051Z"
+        "lastChecked": "2026-12-26T08:26:32.606Z"
       },
       {
         "id": "s:1703604582cf",
@@ -384,7 +316,7 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-26T01:59:16.051Z"
+        "lastChecked": "2026-12-26T08:26:32.606Z"
       },
       {
         "id": "s:1c422cede8f1",
@@ -393,7 +325,7 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-26T01:59:16.051Z"
+        "lastChecked": "2026-12-26T08:26:32.606Z"
       },
       {
         "id": "s:736b0a2d7fff",
@@ -402,7 +334,7 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-26T01:59:16.051Z"
+        "lastChecked": "2026-12-26T08:26:32.606Z"
       },
       {
         "id": "s:07174894bf93",
@@ -411,7 +343,7 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-26T01:59:16.051Z"
+        "lastChecked": "2026-12-26T08:26:32.606Z"
       },
       {
         "id": "s:3c8e1f66611d",
@@ -420,7 +352,7 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-26T01:59:16.051Z"
+        "lastChecked": "2026-12-26T08:26:32.606Z"
       },
       {
         "id": "s:b8b81d0d45cc",
@@ -429,7 +361,7 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-26T01:59:16.051Z"
+        "lastChecked": "2026-12-26T08:26:32.606Z"
       },
       {
         "id": "s:f589f4635aa9",
@@ -438,7 +370,7 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-26T01:59:16.051Z"
+        "lastChecked": "2026-12-26T08:26:32.606Z"
       },
       {
         "id": "s:d706bae67c9c",
@@ -447,7 +379,7 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-26T01:59:16.051Z"
+        "lastChecked": "2026-12-26T08:26:32.606Z"
       },
       {
         "id": "s:6e44252ae04e",
@@ -456,7 +388,7 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-26T01:59:16.051Z"
+        "lastChecked": "2026-12-26T08:26:32.606Z"
       },
       {
         "id": "s:5b4761ce68ed",
@@ -465,7 +397,7 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-26T01:59:16.051Z"
+        "lastChecked": "2026-12-26T08:26:32.606Z"
       },
       {
         "id": "s:7f7469e6109a",
@@ -474,7 +406,7 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-26T01:59:16.051Z"
+        "lastChecked": "2026-12-26T08:26:32.606Z"
       },
       {
         "id": "s:0ce1587fdf02",
@@ -483,7 +415,7 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-26T01:59:16.051Z"
+        "lastChecked": "2026-12-26T08:26:32.606Z"
       },
       {
         "id": "s:5c197d7cea4a",
@@ -492,7 +424,7 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-26T01:59:16.051Z"
+        "lastChecked": "2026-12-26T08:26:32.606Z"
       },
       {
         "id": "s:afde1af0cc20",
@@ -501,7 +433,7 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-26T01:59:16.051Z"
+        "lastChecked": "2026-12-26T08:26:32.606Z"
       },
       {
         "id": "s:454b932b5651",
@@ -510,7 +442,7 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-26T01:59:16.051Z"
+        "lastChecked": "2026-12-26T08:26:32.606Z"
       },
       {
         "id": "s:dedae1178513",
@@ -519,7 +451,7 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-26T01:59:16.051Z"
+        "lastChecked": "2026-12-26T08:26:32.606Z"
       },
       {
         "id": "s:0943ab5e1251",
@@ -528,7 +460,7 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-26T01:59:16.051Z"
+        "lastChecked": "2026-12-26T08:26:32.606Z"
       },
       {
         "id": "s:25fbbf7c586a",
@@ -537,7 +469,7 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-26T01:59:16.051Z"
+        "lastChecked": "2026-12-26T08:26:32.606Z"
       },
       {
         "id": "s:74b68920a468",
@@ -546,7 +478,7 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-26T01:59:16.051Z"
+        "lastChecked": "2026-12-26T08:26:32.606Z"
       },
       {
         "id": "s:48f1c899a32a",
@@ -555,7 +487,7 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-26T01:59:16.051Z"
+        "lastChecked": "2026-12-26T08:26:32.606Z"
       },
       {
         "id": "s:d56e5a02fcb3",
@@ -564,16 +496,7 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-26T01:59:16.051Z"
-      },
-      {
-        "id": "s:b81eb3882023",
-        "name": "Radio Clasica TV (720p)",
-        "url": "https://ares.disfrutaenlared.com:1936/clasica/clasica/playlist.m3u8",
-        "idVideo": "",
-        "logo": "",
-        "status": "online",
-        "lastChecked": "2026-12-26T01:59:16.051Z"
+        "lastChecked": "2026-12-26T08:26:32.606Z"
       },
       {
         "id": "s:ed3fadbb7a6f",
@@ -582,16 +505,7 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-26T01:59:16.051Z"
-      },
-      {
-        "id": "s:4dc0ddeb1ffd",
-        "name": "Radio Mega TV Amazonia (720p)",
-        "url": "https://ares.disfrutaenlared.com:1936/megatv/megatv/playlist.m3u8",
-        "idVideo": "",
-        "logo": "",
-        "status": "online",
-        "lastChecked": "2026-12-26T01:59:16.051Z"
+        "lastChecked": "2026-12-26T08:26:32.606Z"
       },
       {
         "id": "s:ec1d32c440f2",
@@ -600,7 +514,7 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-26T01:59:16.051Z"
+        "lastChecked": "2026-12-26T08:26:32.606Z"
       },
       {
         "id": "s:680de3056dbb",
@@ -609,7 +523,7 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-26T01:59:16.051Z"
+        "lastChecked": "2026-12-26T08:26:32.606Z"
       },
       {
         "id": "s:488d71808228",
@@ -618,7 +532,7 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-26T01:59:16.051Z"
+        "lastChecked": "2026-12-26T08:26:32.606Z"
       },
       {
         "id": "s:a6ac41f1a1a6",
@@ -627,7 +541,7 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-26T01:59:16.051Z"
+        "lastChecked": "2026-12-26T08:26:32.606Z"
       },
       {
         "id": "s:6cc1851d3484",
@@ -636,7 +550,7 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-26T01:59:16.051Z"
+        "lastChecked": "2026-12-26T08:26:32.606Z"
       },
       {
         "id": "s:bdfacabf9ad9",
@@ -645,7 +559,7 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-26T01:59:16.051Z"
+        "lastChecked": "2026-12-26T08:26:32.606Z"
       },
       {
         "id": "s:fff4882bb28a",
@@ -654,7 +568,7 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-26T01:59:16.051Z"
+        "lastChecked": "2026-12-26T08:26:32.606Z"
       },
       {
         "id": "s:cc847f7fa5e4",
@@ -663,7 +577,7 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-26T01:59:16.051Z"
+        "lastChecked": "2026-12-26T08:26:32.606Z"
       },
       {
         "id": "s:5d2ca71afeb0",
@@ -672,7 +586,7 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-26T01:59:16.051Z"
+        "lastChecked": "2026-12-26T08:26:32.606Z"
       },
       {
         "id": "s:c2c588e68e93",
@@ -681,7 +595,7 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-26T01:59:16.051Z"
+        "lastChecked": "2026-12-26T08:26:32.606Z"
       },
       {
         "id": "s:1126b1fa6e70",
@@ -690,7 +604,7 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-26T01:59:16.051Z"
+        "lastChecked": "2026-12-26T08:26:32.606Z"
       },
       {
         "id": "s:6e999bed4442",
@@ -699,7 +613,7 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-26T01:59:16.051Z"
+        "lastChecked": "2026-12-26T08:26:32.606Z"
       },
       {
         "id": "s:4fa518858a50",
@@ -708,7 +622,16 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-26T01:59:16.051Z"
+        "lastChecked": "2026-12-26T08:26:32.606Z"
+      },
+      {
+        "id": "s:f0c96b7a1ce1",
+        "name": "Siglo XXI TV (720p)",
+        "url": "https://edge.enhdtv.com/sigloxxi/index.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-26T08:26:32.606Z"
       },
       {
         "id": "s:fb60cee49ded",
@@ -717,34 +640,7 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-26T01:59:16.051Z"
-      },
-      {
-        "id": "s:f59d464e9363",
-        "name": "SPC Canal 15 (1080p)",
-        "url": "https://183.giatvcdn.com/giatv/giatv-1762252013SPC/1762252013SPC/playlist.m3u8",
-        "idVideo": "",
-        "logo": "",
-        "status": "online",
-        "lastChecked": "2026-12-26T01:59:16.051Z"
-      },
-      {
-        "id": "s:952f9d53b889",
-        "name": "Sucremanta TV (1080p)",
-        "url": "https://183.giatvcdn.com/ssh101/ssh101/ok2026/playlist.m3u8",
-        "idVideo": "",
-        "logo": "",
-        "status": "online",
-        "lastChecked": "2026-12-26T01:59:16.051Z"
-      },
-      {
-        "id": "s:b4f00bdb515f",
-        "name": "TDT Multimedia (720p)",
-        "url": "https://video01.brascast.com/juan6318/juan6318/playlist.m3u8",
-        "idVideo": "",
-        "logo": "",
-        "status": "online",
-        "lastChecked": "2026-12-26T01:59:16.051Z"
+        "lastChecked": "2026-12-26T08:26:32.606Z"
       },
       {
         "id": "s:43e31631be39",
@@ -753,7 +649,7 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-26T01:59:16.051Z"
+        "lastChecked": "2026-12-26T08:26:32.606Z"
       },
       {
         "id": "s:5127f2d5a56c",
@@ -762,7 +658,7 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-26T01:59:16.051Z"
+        "lastChecked": "2026-12-26T08:26:32.606Z"
       },
       {
         "id": "s:5331b1e293c8",
@@ -771,7 +667,7 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-26T01:59:16.051Z"
+        "lastChecked": "2026-12-26T08:26:32.606Z"
       },
       {
         "id": "s:f6e14c37658b",
@@ -780,7 +676,7 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-26T01:59:16.051Z"
+        "lastChecked": "2026-12-26T08:26:32.606Z"
       },
       {
         "id": "s:5bbcdd85b92f",
@@ -789,7 +685,7 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-26T01:59:16.051Z"
+        "lastChecked": "2026-12-26T08:26:32.606Z"
       },
       {
         "id": "s:94ca865cc479",
@@ -798,7 +694,7 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-26T01:59:16.051Z"
+        "lastChecked": "2026-12-26T08:26:32.606Z"
       },
       {
         "id": "s:cf5ca62c6f2c",
@@ -807,7 +703,7 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-26T01:59:16.051Z"
+        "lastChecked": "2026-12-26T08:26:32.606Z"
       },
       {
         "id": "s:0eb14015ee2f",
@@ -816,7 +712,7 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-26T01:59:16.051Z"
+        "lastChecked": "2026-12-26T08:26:32.606Z"
       },
       {
         "id": "s:90dcd6ffef5d",
@@ -825,7 +721,7 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-26T01:59:16.051Z"
+        "lastChecked": "2026-12-26T08:26:32.606Z"
       },
       {
         "id": "s:74a803d657d2",
@@ -834,7 +730,7 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-26T01:59:16.051Z"
+        "lastChecked": "2026-12-26T08:26:32.606Z"
       },
       {
         "id": "s:624a9da63181",
@@ -843,7 +739,7 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-26T01:59:16.051Z"
+        "lastChecked": "2026-12-26T08:26:32.606Z"
       },
       {
         "id": "s:238cca469c90",
@@ -852,7 +748,7 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-26T01:59:16.051Z"
+        "lastChecked": "2026-12-26T08:26:32.606Z"
       },
       {
         "id": "s:273eb665f6ae",
@@ -861,7 +757,7 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-26T01:59:16.051Z"
+        "lastChecked": "2026-12-26T08:26:32.606Z"
       },
       {
         "id": "s:0b3def1aae77",
@@ -870,7 +766,7 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-26T01:59:16.051Z"
+        "lastChecked": "2026-12-26T08:26:32.606Z"
       },
       {
         "id": "s:4cb3a317a74d",
@@ -879,7 +775,7 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-26T01:59:16.051Z"
+        "lastChecked": "2026-12-26T08:26:32.606Z"
       },
       {
         "id": "s:e730a4fda4b9",
@@ -888,7 +784,7 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-26T01:59:16.051Z"
+        "lastChecked": "2026-12-26T08:26:32.606Z"
       },
       {
         "id": "s:0a82cfadf7f6",
@@ -897,7 +793,7 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-26T01:59:16.051Z"
+        "lastChecked": "2026-12-26T08:26:32.606Z"
       },
       {
         "id": "s:baac7ad81a79",
@@ -906,7 +802,7 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-26T01:59:16.051Z"
+        "lastChecked": "2026-12-26T08:26:32.606Z"
       },
       {
         "id": "s:4af6889d0a33",
@@ -915,7 +811,7 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-26T01:59:16.051Z"
+        "lastChecked": "2026-12-26T08:26:32.606Z"
       },
       {
         "id": "s:4db77f56dcd2",
@@ -924,7 +820,7 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-26T01:59:16.051Z"
+        "lastChecked": "2026-12-26T08:26:32.606Z"
       },
       {
         "id": "s:3e063a71b981",
@@ -933,16 +829,7 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-26T01:59:16.051Z"
-      },
-      {
-        "id": "s:9dfcbc0d7fb7",
-        "name": "Unitel Cochabamba (720p)",
-        "url": "https://mdstrm.com/live-stream-playlist/691f2aeb5ac95d286c49af8d.m3u8",
-        "idVideo": "",
-        "logo": "",
-        "status": "online",
-        "lastChecked": "2026-12-26T01:59:16.051Z"
+        "lastChecked": "2026-12-26T08:26:32.606Z"
       },
       {
         "id": "s:714ba62544d5",
@@ -951,25 +838,7 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-26T01:59:16.051Z"
-      },
-      {
-        "id": "s:a1dd6bf115ca",
-        "name": "Unitel La Paz (720p)",
-        "url": "https://mdstrm.com/live-stream-playlist/6928b14aaa768aad947bf65d.m3u8",
-        "idVideo": "",
-        "logo": "",
-        "status": "online",
-        "lastChecked": "2026-12-26T01:59:16.051Z"
-      },
-      {
-        "id": "s:0e97c54312a3",
-        "name": "Unitel Santa Cruz (720p)",
-        "url": "https://mdstrm.com/live-stream-playlist/692b7e7ac84183fcf9e3462d.m3u8",
-        "idVideo": "",
-        "logo": "",
-        "status": "online",
-        "lastChecked": "2026-12-26T01:59:16.051Z"
+        "lastChecked": "2026-12-26T08:26:32.606Z"
       },
       {
         "id": "s:c3341b53f928",
@@ -978,16 +847,7 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-26T01:59:16.051Z"
-      },
-      {
-        "id": "s:24ee2cccff76",
-        "name": "Univalle Televisión (1080p)",
-        "url": "https://master.tucableip.com/univalletv/playlist.m3u8",
-        "idVideo": "",
-        "logo": "",
-        "status": "online",
-        "lastChecked": "2026-12-26T01:59:16.051Z"
+        "lastChecked": "2026-12-26T08:26:32.606Z"
       },
       {
         "id": "s:764cf7a3d9ad",
@@ -996,7 +856,7 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-26T01:59:16.051Z"
+        "lastChecked": "2026-12-26T08:26:32.606Z"
       },
       {
         "id": "s:1b7653ba84b6",
@@ -1005,16 +865,7 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-26T01:59:16.051Z"
-      },
-      {
-        "id": "s:74e7114f6d82",
-        "name": "UPEA TV (720p)",
-        "url": "https://tvstream.upea.bo/hls/oSs0jSWumTFIIVY97559.m3u8",
-        "idVideo": "",
-        "logo": "",
-        "status": "online",
-        "lastChecked": "2026-12-26T01:59:16.051Z"
+        "lastChecked": "2026-12-26T08:26:32.606Z"
       },
       {
         "id": "s:c3e922fe9ae8",
@@ -1023,7 +874,7 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-26T01:59:16.051Z"
+        "lastChecked": "2026-12-26T08:26:32.606Z"
       },
       {
         "id": "s:d0a109155d63",
@@ -1032,7 +883,7 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-26T01:59:16.051Z"
+        "lastChecked": "2026-12-26T08:26:32.606Z"
       },
       {
         "id": "s:7f0dbb57af1c",
@@ -1041,7 +892,7 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-26T01:59:16.051Z"
+        "lastChecked": "2026-12-26T08:26:32.606Z"
       },
       {
         "id": "s:0da12f33bd4f",
@@ -1050,7 +901,7 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-26T01:59:16.051Z"
+        "lastChecked": "2026-12-26T08:26:32.606Z"
       }
     ]
   }
