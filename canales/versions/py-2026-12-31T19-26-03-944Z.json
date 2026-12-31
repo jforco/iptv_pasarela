@@ -11,7 +11,7 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-24T21:47:26.932Z"
+        "lastChecked": "2026-12-31T19:26:03.944Z"
       },
       {
         "id": "s:302b9ea92446",
@@ -20,7 +20,7 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-24T21:47:26.932Z"
+        "lastChecked": "2026-12-31T19:26:03.944Z"
       },
       {
         "id": "s:7f4c717b6f4d",
@@ -29,7 +29,7 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-24T21:47:26.932Z"
+        "lastChecked": "2026-12-31T19:26:03.944Z"
       },
       {
         "id": "s:903b22386788",
@@ -38,7 +38,7 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-24T21:47:26.932Z"
+        "lastChecked": "2026-12-31T19:26:03.944Z"
       },
       {
         "id": "s:045d90972b44",
@@ -47,7 +47,7 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-24T21:47:26.932Z"
+        "lastChecked": "2026-12-31T19:26:03.944Z"
       },
       {
         "id": "s:b05d0cb80c71",
@@ -56,7 +56,7 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-24T21:47:26.932Z"
+        "lastChecked": "2026-12-31T19:26:03.944Z"
       },
       {
         "id": "s:cf78aab43bf4",
@@ -65,7 +65,7 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-24T21:47:26.932Z"
+        "lastChecked": "2026-12-31T19:26:03.944Z"
       },
       {
         "id": "s:16bde28372d1",
@@ -74,7 +74,7 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-24T21:47:26.932Z"
+        "lastChecked": "2026-12-31T19:26:03.944Z"
       },
       {
         "id": "s:aa68af21aa0f",
@@ -83,7 +83,7 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-24T21:47:26.932Z"
+        "lastChecked": "2026-12-31T19:26:03.944Z"
       },
       {
         "id": "s:d257086203c4",
@@ -92,16 +92,7 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-24T21:47:26.932Z"
-      },
-      {
-        "id": "s:4e37d7e98558",
-        "name": "Canal 8 C&C Producciones",
-        "url": "https://video.hostingcaaguazu.com:19360/canal8cvs/canal8cvs.m3u8",
-        "idVideo": "",
-        "logo": "",
-        "status": "online",
-        "lastChecked": "2026-12-24T21:47:26.932Z"
+        "lastChecked": "2026-12-31T19:26:03.944Z"
       },
       {
         "id": "s:7e709163c4f1",
@@ -110,7 +101,16 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-24T21:47:26.932Z"
+        "lastChecked": "2026-12-31T19:26:03.944Z"
+      },
+      {
+        "id": "s:e316fd26abf5",
+        "name": "Cosmos TV (720p)",
+        "url": "https://video.hostingcaaguazu.com:19360/cosmostv/cosmostv.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-31T19:26:03.944Z"
       },
       {
         "id": "s:85a6fb9a950b",
@@ -119,7 +119,7 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-24T21:47:26.932Z"
+        "lastChecked": "2026-12-31T19:26:03.944Z"
       },
       {
         "id": "s:18cd38ae1377",
@@ -128,7 +128,7 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-24T21:47:26.932Z"
+        "lastChecked": "2026-12-31T19:26:03.944Z"
       },
       {
         "id": "s:39e6da978e00",
@@ -137,7 +137,7 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-24T21:47:26.932Z"
+        "lastChecked": "2026-12-31T19:26:03.944Z"
       },
       {
         "id": "s:b7f3e47792a0",
@@ -146,7 +146,7 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-24T21:47:26.932Z"
+        "lastChecked": "2026-12-31T19:26:03.944Z"
       },
       {
         "id": "s:c452259cf1f6",
@@ -155,7 +155,7 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-24T21:47:26.932Z"
+        "lastChecked": "2026-12-31T19:26:03.944Z"
       },
       {
         "id": "s:66bc62966882",
@@ -164,7 +164,7 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-24T21:47:26.932Z"
+        "lastChecked": "2026-12-31T19:26:03.944Z"
       },
       {
         "id": "s:1d26d28b0532",
@@ -173,7 +173,25 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-24T21:47:26.932Z"
+        "lastChecked": "2026-12-31T19:26:03.944Z"
+      },
+      {
+        "id": "s:b4d7fc01a205",
+        "name": "Nanduti (1080p)",
+        "url": "https://nanduti.b-cdn.net/Source.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-31T19:26:03.944Z"
+      },
+      {
+        "id": "s:e5bce79dc63c",
+        "name": "Nanduti (720p)",
+        "url": "https://nanduti.b-cdn.net/720p.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-31T19:26:03.944Z"
       },
       {
         "id": "s:f8a7d0f63f02",
@@ -182,7 +200,7 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-24T21:47:26.932Z"
+        "lastChecked": "2026-12-31T19:26:03.944Z"
       },
       {
         "id": "s:2e0c20d1a45f",
@@ -191,16 +209,16 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-24T21:47:26.932Z"
+        "lastChecked": "2026-12-31T19:26:03.944Z"
       },
       {
-        "id": "s:a6719eb43b16",
-        "name": "Oviedo TV",
-        "url": "https://video.wilohosting.com:19360/oviedotv/oviedotv.m3u8",
+        "id": "s:eeb9bde46536",
+        "name": "Occidental TV",
+        "url": "https://video.wilohosting.com:19360/occidentaltv/occidentaltv.m3u8",
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-24T21:47:26.932Z"
+        "lastChecked": "2026-12-31T19:26:03.944Z"
       },
       {
         "id": "s:48996a0829db",
@@ -209,7 +227,7 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-24T21:47:26.932Z"
+        "lastChecked": "2026-12-31T19:26:03.944Z"
       },
       {
         "id": "s:77c9886b25f8",
@@ -218,7 +236,7 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-24T21:47:26.932Z"
+        "lastChecked": "2026-12-31T19:26:03.944Z"
       },
       {
         "id": "s:c64c47f4c89c",
@@ -227,7 +245,16 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-24T21:47:26.932Z"
+        "lastChecked": "2026-12-31T19:26:03.944Z"
+      },
+      {
+        "id": "s:22faabdda908",
+        "name": "Productiva TV (720p)",
+        "url": "https://copacoradios.desdeparaguay.net/productivatv/productivatv_baja/playlist.m3u8?admin=nacion",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-31T19:26:03.944Z"
       },
       {
         "id": "s:b6c9f0be84f7",
@@ -236,7 +263,7 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-24T21:47:26.932Z"
+        "lastChecked": "2026-12-31T19:26:03.944Z"
       },
       {
         "id": "s:fe61f3045bc1",
@@ -245,7 +272,7 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-24T21:47:26.932Z"
+        "lastChecked": "2026-12-31T19:26:03.944Z"
       },
       {
         "id": "s:cf8a819c5e8f",
@@ -254,7 +281,25 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-24T21:47:26.932Z"
+        "lastChecked": "2026-12-31T19:26:03.944Z"
+      },
+      {
+        "id": "s:081447157a06",
+        "name": "RB TV (1080p)",
+        "url": "https://video.hostingcaaguazu.com:19360/rbtv/rbtv.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-31T19:26:03.944Z"
+      },
+      {
+        "id": "s:b2e395bb636e",
+        "name": "RCC TV (1080p) [Not 24/7]",
+        "url": "https://copacoradios.desdeparaguay.net/rcctv/rcctv/playlist.m3u8?admin=nacion",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-31T19:26:03.944Z"
       },
       {
         "id": "s:4166103f6d56",
@@ -263,7 +308,7 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-24T21:47:26.932Z"
+        "lastChecked": "2026-12-31T19:26:03.944Z"
       },
       {
         "id": "s:d633d8f780af",
@@ -272,7 +317,7 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-24T21:47:26.932Z"
+        "lastChecked": "2026-12-31T19:26:03.944Z"
       },
       {
         "id": "s:64926bcf2993",
@@ -281,7 +326,7 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-24T21:47:26.932Z"
+        "lastChecked": "2026-12-31T19:26:03.944Z"
       },
       {
         "id": "s:8e63daf11fe2",
@@ -290,7 +335,7 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-24T21:47:26.932Z"
+        "lastChecked": "2026-12-31T19:26:03.944Z"
       },
       {
         "id": "s:63cf365bf813",
@@ -299,7 +344,7 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-24T21:47:26.932Z"
+        "lastChecked": "2026-12-31T19:26:03.944Z"
       },
       {
         "id": "s:931091ed7706",
@@ -308,16 +353,7 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-24T21:47:26.932Z"
-      },
-      {
-        "id": "s:4099a87be469",
-        "name": "Suceso TV (720p) [Not 24/7]",
-        "url": "https://live.enhdtv.com:8081/8060/index.m3u8",
-        "idVideo": "",
-        "logo": "",
-        "status": "online",
-        "lastChecked": "2026-12-24T21:47:26.932Z"
+        "lastChecked": "2026-12-31T19:26:03.944Z"
       },
       {
         "id": "s:e8dcb59ee2a1",
@@ -326,7 +362,7 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-24T21:47:26.932Z"
+        "lastChecked": "2026-12-31T19:26:03.944Z"
       },
       {
         "id": "s:0f6aa90f52d0",
@@ -335,16 +371,7 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-24T21:47:26.932Z"
-      },
-      {
-        "id": "s:483231e731f0",
-        "name": "Telefuturo (1080p)",
-        "url": "https://copacotf.desdeparaguay.net/telefuturo/telefuturo_py_alta/playlist.m3u8",
-        "idVideo": "",
-        "logo": "",
-        "status": "online",
-        "lastChecked": "2026-12-24T21:47:26.932Z"
+        "lastChecked": "2026-12-31T19:26:03.944Z"
       },
       {
         "id": "s:e22fc33c00fa",
@@ -353,7 +380,7 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-24T21:47:26.932Z"
+        "lastChecked": "2026-12-31T19:26:03.944Z"
       },
       {
         "id": "s:2e177962d9f3",
@@ -362,7 +389,7 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-24T21:47:26.932Z"
+        "lastChecked": "2026-12-31T19:26:03.944Z"
       },
       {
         "id": "s:7fc6daba833c",
@@ -371,7 +398,7 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-24T21:47:26.932Z"
+        "lastChecked": "2026-12-31T19:26:03.944Z"
       },
       {
         "id": "s:2efcff7d207e",
@@ -380,7 +407,7 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-24T21:47:26.932Z"
+        "lastChecked": "2026-12-31T19:26:03.944Z"
       },
       {
         "id": "s:cc5ec1b9f6d2",
@@ -389,7 +416,7 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-24T21:47:26.932Z"
+        "lastChecked": "2026-12-31T19:26:03.944Z"
       },
       {
         "id": "s:25b8d7812ae0",
@@ -398,7 +425,7 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-24T21:47:26.932Z"
+        "lastChecked": "2026-12-31T19:26:03.944Z"
       },
       {
         "id": "s:346f2a7296d6",
@@ -407,7 +434,7 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-24T21:47:26.932Z"
+        "lastChecked": "2026-12-31T19:26:03.944Z"
       },
       {
         "id": "s:87fbd1e7961a",
@@ -416,7 +443,7 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-24T21:47:26.932Z"
+        "lastChecked": "2026-12-31T19:26:03.944Z"
       },
       {
         "id": "s:8792af8e208f",
@@ -425,7 +452,16 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-24T21:47:26.932Z"
+        "lastChecked": "2026-12-31T19:26:03.944Z"
+      },
+      {
+        "id": "s:102d83e2ae98",
+        "name": "UnionTV (1080p)",
+        "url": "https://tigocloud.desdeparaguay.net/800tv/800tv/playlist.m3u8",
+        "idVideo": "",
+        "logo": "",
+        "status": "online",
+        "lastChecked": "2026-12-31T19:26:03.944Z"
       },
       {
         "id": "s:466080a63f79",
@@ -434,7 +470,7 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-24T21:47:26.932Z"
+        "lastChecked": "2026-12-31T19:26:03.944Z"
       },
       {
         "id": "s:240474d708c3",
@@ -443,7 +479,7 @@
         "idVideo": "",
         "logo": "",
         "status": "online",
-        "lastChecked": "2026-12-24T21:47:26.932Z"
+        "lastChecked": "2026-12-31T19:26:03.944Z"
       }
     ]
   }
